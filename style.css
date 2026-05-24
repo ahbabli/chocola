@@ -1,0 +1,128 @@
+.s-block.s-block--hero-area {
+  background-image: url("https://github.com/ahbabli/ronda/blob/main/bformobile.jpg?raw=true");
+  background-image: url("https://github.com/ahbabli/ronda/blob/main/bformobile.jpg?raw=true");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.s-block.s-block--hero-area > div:first-child {
+  flex-direction: column-reverse;
+  column-gap: 20px;
+  margin-top: 20px;
+}
+.s-block.s-block--hero-area h2 {
+  color: #c41f2f;
+  font-size: 3rem;
+}
+.s-block.s-block--hero-area h3 {
+  color: #c41f2f;
+}
+.s-block.s-block--hero-area p {
+  color: #c41f2f;
+}
+salla-button .s-button-element {
+  background-color: #c41f2f !important;
+  outline: none;
+  border: none;
+  color: rgb(255, 255, 200);
+}
+.s-block-statistics {
+  background-color: #c41f2f !important;
+}
+.s-block-statistics h3 {
+  color: white;
+  font-size: 30px;
+}
+.s-block-statistics p {
+  color: white;
+}
+.s-block-statistics i {
+  color: rgb(255, 255, 200);
+}
+.s-block-statistics > div:first-child {
+  display: grid; /* grid */
+  grid-template-columns: 1fr; /* grid-cols-1 */
+  gap: 1rem;
+}
+.product-image-container img {
+  width: fit-content !important;
+  height: fit-content !important;
+  margin: auto;
+}
+.product-image-container > div:first-child {
+  width: fit-content;
+  height: fit-content;
+}
+.s-block--fast-checkout-main> div:first-child > div:first-child {
+  display: flex;
+  flex-direction: column !important;
+  
+}
+.s-block--fast-checkout-main> div:first-child > div:first-child > div:first-child {
+  width: fit-content;
+  background-size: cover;
+  
+}
+
+.s-block--fast-checkout__header h2 {
+  color: #c41f2f;
+}
+.s-block--fast-checkout__header p {
+  background-color: #c41f2f;
+  color: white;
+  width: fit-content;
+  padding: 7px;
+  border-radius: 12px;
+}
+.s-block--fast-checkout-main> div:first-child > div:first-child > div:nth-child(2) > div:first-child {
+ display: flex;
+ justify-content: center;
+ background-color: #c41f2f;
+ color: white;
+ border-radius: 7px;
+ padding-top: 10px;
+}
+.s-block--fast-checkout-main> div:first-child > div:first-child > div:nth-child(2) > div:first-child h2 {
+ color: white;
+}
+.s-block--fast-checkout-main> div:first-child > div:first-child > div:nth-child(2) > div:first-child span:first-child {
+ color: white;
+}
+.s-block--fast-checkout-main> div:first-child > div:first-child > div:nth-child(2) > div:first-child span:nth-child(2) {
+ color:rgb(253, 253, 155) ;
+}
+.s-block--fast-checkout-main> div:first-child > div:first-child > div:nth-child(2) > div:first-child span:nth-child(3) {
+ color:rgb(209, 209, 185) ;
+}
+@media (min-width: 1024px) {
+  .s-block.s-block--hero-area {
+    background-image: url("https://github.com/ahbabli/ronda/blob/main/b2.jpg?raw=true");
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+  .s-block.s-block--hero-area > div:first-child {
+    flex-direction: row;
+    gap: 3rem;
+  }
+  .s-block.s-block--hero-area h2 {
+    font-size: 4rem;
+    line-height: 83px;
+  }
+  .s-block-statistics h3 {
+    color: white;
+    font-size: 40px;
+  }
+  .s-block-statistics > div:first-child {
+    display: grid; /* grid */
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2.5rem;
+  }
+ section.s-block--fast-checkout-main > div:nth-child(3) {
+  width: 100%; /* lg:w-64 */
+  flex-shrink: 0;
+}
+}
+@media (min-width: 640px) {
+  .s-block.s-block--hero-area h2 {
+    font-size: 4rem;
+  }
+}

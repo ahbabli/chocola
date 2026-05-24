@@ -1,0 +1,2607 @@
+<html lang="ar" dir="rtl"
+    style="--color-primary: #b51a00; --color-primary-light: #b51a00; --color-primary-dark: #b51a00; --color-primary-reverse: #ffe6cc; --font-main: PingARLT;">
+
+<head>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        :host {
+            display: block
+        }
+    </style>
+    <style>
+        .s-loading {
+            animation: spin 1s linear infinite;
+            fill: var(--color-primary)
+        }
+
+        .s-loading-container {
+            display: flex;
+            justify-content: center;
+            align-items: center
+        }
+
+        @keyframes spin {
+            0% {
+                transform: rotate(0deg)
+            }
+
+            100% {
+                transform: rotate(360deg)
+            }
+        }
+    </style>
+    <style>
+        body {
+            transition: opacity ease-in 0.2s;
+        }
+
+        body[unresolved] {
+            opacity: 0;
+            display: block;
+            overflow: hidden;
+            position: relative;
+        }
+    </style>
+    <meta charset="utf-8">
+    <style data-styles="">
+        salla-mini-checkout-modal,
+        salla-mini-checkout-widget {
+            visibility: hidden
+        }
+
+        .hydrated {
+            visibility: inherit
+        }
+    </style>
+    <style data-styles="">
+        slot-fb {
+            display: contents
+        }
+
+        slot-fb[hidden] {
+            display: none
+        }
+
+        salla-accordion,
+        salla-accordion-body,
+        salla-accordion-head,
+        salla-add-product-button,
+        salla-advertisement,
+        salla-alert,
+        salla-app-install-alert,
+        salla-apps-icons,
+        salla-booking-field,
+        salla-bottom-alert,
+        salla-breadcrumb,
+        salla-button,
+        salla-cart-item-offers,
+        salla-cart-summary,
+        salla-color-picker,
+        salla-comment-form,
+        salla-comment-item,
+        salla-comments,
+        salla-conditional-fields,
+        salla-conditional-offer,
+        salla-contacts,
+        salla-count-down,
+        salla-datetime-picker,
+        salla-drawer,
+        salla-file-upload,
+        salla-filters,
+        salla-filters-widget,
+        salla-gifting,
+        salla-infinite-scroll,
+        salla-installment,
+        salla-list-tile,
+        salla-loading,
+        salla-localization-modal,
+        salla-login-modal,
+        salla-loyalty,
+        salla-loyalty-prize-item,
+        salla-loyalty-program,
+        salla-maintenance-alert,
+        salla-map,
+        salla-menu,
+        salla-metadata,
+        salla-modal,
+        salla-multiple-bundle-product,
+        salla-multiple-bundle-product-cart,
+        salla-multiple-bundle-product-details,
+        salla-multiple-bundle-product-options-modal,
+        salla-multiple-bundle-product-slider,
+        salla-notification-item,
+        salla-notifications,
+        salla-offer,
+        salla-offer-modal,
+        salla-order-details,
+        salla-order-details-multiple-bundle-product,
+        salla-order-details-options,
+        salla-order-summary,
+        salla-orders,
+        salla-payments,
+        salla-placeholder,
+        salla-price-range,
+        salla-product-availability,
+        salla-product-card,
+        salla-product-options,
+        salla-product-size-guide,
+        salla-products-list,
+        salla-products-slider,
+        salla-progress-bar,
+        salla-quantity-input,
+        salla-quick-buy,
+        salla-quick-order,
+        salla-rating-modal,
+        salla-rating-stars,
+        salla-review-card,
+        salla-reviews,
+        salla-reviews-page,
+        salla-reviews-summary,
+        salla-scopes,
+        salla-search,
+        salla-skeleton,
+        salla-slider,
+        salla-social,
+        salla-social-share,
+        salla-tab-content,
+        salla-tab-header,
+        salla-tabs,
+        salla-tel-input,
+        salla-tiered-offer,
+        salla-tooltip,
+        salla-user-menu,
+        salla-user-profile,
+        salla-user-settings,
+        salla-verify,
+        salla-wallet {
+            visibility: hidden
+        }
+
+        .hydrated {
+            visibility: inherit
+        }
+    </style>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet"
+        href="https://cdn.assets.salla.network/theme-landing-page/master/_next/static/css/f27926702c5a94ec.css"
+        data-precedence="next">
+    <link rel="preload" as="script" fetchpriority="low"
+        href="https://cdn.assets.salla.network/theme-landing-page/master/_next/static/chunks/webpack-1491662685cfe890.js">
+    <script type="text/javascript" async="" src="https://analytics.tiktok.com/i18n/pixel/static/identify_c4432507.js">
+    </script>
+    <script type="text/javascript" async="" src="https://analytics.tiktok.com/i18n/pixel/static/main.MWYyNDJlNWM5MA.js"
+        data-id="D2E7U23C77U67ECJ8P20"></script>
+    <script async="true"
+        src="https://tr.snapchat.com/config/com/372becb5-4e1e-4730-86cc-7a100adf9e8d.js?v=3.53.1-2511202206"
+        crossorigin="anonymous"></script>
+    <script type="text/javascript" async=""
+        src="https://www.googletagmanager.com/gtag/js?id=G-X7P3K2TW29&amp;cx=c&amp;gtm=4e5bi1"></script>
+    <script type="text/javascript" async=""
+        src="https://www.googletagmanager.com/gtag/js?id=AW-17436698298&amp;cx=c&amp;gtm=4e5bi1"></script>
+    <script async="" src="https://connect.facebook.net/en_US/fbevents.js"></script>
+    <script async="" src="https://mc.yandex.ru/metrika/tag.js"></script>
+    <script async="" src="https://sc-static.net/scevent.min.js"></script>
+    <script type="text/javascript" async=""
+        src="https://www.googletagmanager.com/gtag/destination?id=G-X7P3K2TW29&amp;cx=c&amp;gtm=4e5bi1"></script>
+    <script type="text/javascript" async=""
+        src="https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=D2E7U23C77U67ECJ8P20&amp;lib=ttq"></script>
+    <script async=""
+        src="https://cdn.assets.salla.network/theme-landing-page/master/_next/static/chunks/fd9d1056-91585fb0957f872d.js"
+        type="text/javascript"></script>
+    <script async=""
+        src="https://cdn.assets.salla.network/theme-landing-page/master/_next/static/chunks/7023-621cd63b63ff3e3b.js"
+        type="text/javascript"></script>
+    <script async=""
+        src="https://cdn.assets.salla.network/theme-landing-page/master/_next/static/chunks/main-app-b522dee6062c25cc.js"
+        type="text/javascript"></script>
+    <script async=""
+        src="https://cdn.assets.salla.network/theme-landing-page/master/_next/static/chunks/41ade5dc-c23821a8bd310206.js"
+        type="text/javascript"></script>
+    <script async=""
+        src="https://cdn.assets.salla.network/theme-landing-page/master/_next/static/chunks/9086-6c4e9caabc96edb3.js"
+        type="text/javascript"></script>
+    <script async=""
+        src="https://cdn.assets.salla.network/theme-landing-page/master/_next/static/chunks/7138-4ee43c08cad3227f.js"
+        type="text/javascript"></script>
+    <script async=""
+        src="https://cdn.assets.salla.network/theme-landing-page/master/_next/static/chunks/801-5ad6b10aa893a6e9.js"
+        type="text/javascript"></script>
+    <script async=""
+        src="https://cdn.assets.salla.network/theme-landing-page/master/_next/static/chunks/app/page-4162052c27558b52.js"
+        type="text/javascript"></script>
+    <script async=""
+        src="https://cdn.assets.salla.network/theme-landing-page/master/_next/static/chunks/9426-eead71c35c63d547.js"
+        type="text/javascript"></script>
+    <script async=""
+        src="https://cdn.assets.salla.network/theme-landing-page/master/_next/static/chunks/app/layout-3a761521e09f1677.js"
+        type="text/javascript"></script>
+    <script async=""
+        src="https://cdn.assets.salla.network/theme-landing-page/master/_next/static/chunks/app/error-e328347f4757f82c.js"
+        type="text/javascript"></script>
+    <script async=""
+        src="https://cdn.assets.salla.network/theme-landing-page/master/_next/static/chunks/app/not-found-faae8073c51af964.js"
+        type="text/javascript"></script>
+    <link rel="preload"
+        href="https://cdn.assets.salla.network/prod/@salla.sa/fast-checkout-widget/v0.0.14/widget.esm.js" as="script">
+    <script
+        src="https://cdn.assets.salla.network/theme-landing-page/master/_next/static/chunks/polyfills-78c92fac7aa8fdd8.js"
+        nomodule="" type="text/javascript"></script>
+    <style>
+        .swal2-popup.swal2-toast {
+            box-sizing: border-box;
+            grid-column: 1/4 !important;
+            grid-row: 1/4 !important;
+            grid-template-columns: min-content auto min-content;
+            padding: 1em;
+            overflow-y: hidden;
+            background: #fff;
+            box-shadow: 0 0 1px rgba(0, 0, 0, .075), 0 1px 2px rgba(0, 0, 0, .075), 1px 2px 4px rgba(0, 0, 0, .075), 1px 3px 8px rgba(0, 0, 0, .075), 2px 4px 16px rgba(0, 0, 0, .075);
+            pointer-events: all
+        }
+
+        .swal2-popup.swal2-toast>* {
+            grid-column: 2
+        }
+
+        .swal2-popup.swal2-toast .swal2-title {
+            margin: .5em 1em;
+            padding: 0;
+            font-size: 1em;
+            text-align: initial
+        }
+
+        .swal2-popup.swal2-toast .swal2-loading {
+            justify-content: center
+        }
+
+        .swal2-popup.swal2-toast .swal2-input {
+            height: 2em;
+            margin: .5em;
+            font-size: 1em
+        }
+
+        .swal2-popup.swal2-toast .swal2-validation-message {
+            font-size: 1em
+        }
+
+        .swal2-popup.swal2-toast .swal2-footer {
+            margin: .5em 0 0;
+            padding: .5em 0 0;
+            font-size: .8em
+        }
+
+        .swal2-popup.swal2-toast .swal2-close {
+            grid-column: 3/3;
+            grid-row: 1/99;
+            align-self: center;
+            width: .8em;
+            height: .8em;
+            margin: 0;
+            font-size: 2em
+        }
+
+        .swal2-popup.swal2-toast .swal2-html-container {
+            margin: .5em 1em;
+            padding: 0;
+            overflow: initial;
+            font-size: 1em;
+            text-align: initial
+        }
+
+        .swal2-popup.swal2-toast .swal2-html-container:empty {
+            padding: 0
+        }
+
+        .swal2-popup.swal2-toast .swal2-loader {
+            grid-column: 1;
+            grid-row: 1/99;
+            align-self: center;
+            width: 2em;
+            height: 2em;
+            margin: .25em
+        }
+
+        .swal2-popup.swal2-toast .swal2-icon {
+            grid-column: 1;
+            grid-row: 1/99;
+            align-self: center;
+            width: 2em;
+            min-width: 2em;
+            height: 2em;
+            margin: 0 .5em 0 0
+        }
+
+        .swal2-popup.swal2-toast .swal2-icon .swal2-icon-content {
+            display: flex;
+            align-items: center;
+            font-size: 1.8em;
+            font-weight: bold
+        }
+
+        .swal2-popup.swal2-toast .swal2-icon.swal2-success .swal2-success-ring {
+            width: 2em;
+            height: 2em
+        }
+
+        .swal2-popup.swal2-toast .swal2-icon.swal2-error [class^=swal2-x-mark-line] {
+            top: .875em;
+            width: 1.375em
+        }
+
+        .swal2-popup.swal2-toast .swal2-icon.swal2-error [class^=swal2-x-mark-line][class$=left] {
+            left: .3125em
+        }
+
+        .swal2-popup.swal2-toast .swal2-icon.swal2-error [class^=swal2-x-mark-line][class$=right] {
+            right: .3125em
+        }
+
+        .swal2-popup.swal2-toast .swal2-actions {
+            justify-content: flex-start;
+            height: auto;
+            margin: 0;
+            margin-top: .5em;
+            padding: 0 .5em
+        }
+
+        .swal2-popup.swal2-toast .swal2-styled {
+            margin: .25em .5em;
+            padding: .4em .6em;
+            font-size: 1em
+        }
+
+        .swal2-popup.swal2-toast .swal2-success {
+            border-color: #a5dc86
+        }
+
+        .swal2-popup.swal2-toast .swal2-success [class^=swal2-success-circular-line] {
+            position: absolute;
+            width: 1.6em;
+            height: 3em;
+            transform: rotate(45deg);
+            border-radius: 50%
+        }
+
+        .swal2-popup.swal2-toast .swal2-success [class^=swal2-success-circular-line][class$=left] {
+            top: -0.8em;
+            left: -0.5em;
+            transform: rotate(-45deg);
+            transform-origin: 2em 2em;
+            border-radius: 4em 0 0 4em
+        }
+
+        .swal2-popup.swal2-toast .swal2-success [class^=swal2-success-circular-line][class$=right] {
+            top: -0.25em;
+            left: .9375em;
+            transform-origin: 0 1.5em;
+            border-radius: 0 4em 4em 0
+        }
+
+        .swal2-popup.swal2-toast .swal2-success .swal2-success-ring {
+            width: 2em;
+            height: 2em
+        }
+
+        .swal2-popup.swal2-toast .swal2-success .swal2-success-fix {
+            top: 0;
+            left: .4375em;
+            width: .4375em;
+            height: 2.6875em
+        }
+
+        .swal2-popup.swal2-toast .swal2-success [class^=swal2-success-line] {
+            height: .3125em
+        }
+
+        .swal2-popup.swal2-toast .swal2-success [class^=swal2-success-line][class$=tip] {
+            top: 1.125em;
+            left: .1875em;
+            width: .75em
+        }
+
+        .swal2-popup.swal2-toast .swal2-success [class^=swal2-success-line][class$=long] {
+            top: .9375em;
+            right: .1875em;
+            width: 1.375em
+        }
+
+        .swal2-popup.swal2-toast .swal2-success.swal2-icon-show .swal2-success-line-tip {
+            animation: swal2-toast-animate-success-line-tip .75s
+        }
+
+        .swal2-popup.swal2-toast .swal2-success.swal2-icon-show .swal2-success-line-long {
+            animation: swal2-toast-animate-success-line-long .75s
+        }
+
+        .swal2-popup.swal2-toast.swal2-show {
+            animation: swal2-toast-show .5s
+        }
+
+        .swal2-popup.swal2-toast.swal2-hide {
+            animation: swal2-toast-hide .1s forwards
+        }
+
+        div:where(.swal2-container) {
+            display: grid;
+            position: fixed;
+            z-index: 1060;
+            inset: 0;
+            box-sizing: border-box;
+            grid-template-areas: "top-start     top            top-end""center-start  center         center-end""bottom-start  bottom-center  bottom-end";
+            grid-template-rows: minmax(min-content, auto) minmax(min-content, auto) minmax(min-content, auto);
+            height: 100%;
+            padding: .625em;
+            overflow-x: hidden;
+            transition: background-color .1s;
+            -webkit-overflow-scrolling: touch
+        }
+
+        div:where(.swal2-container).swal2-backdrop-show,
+        div:where(.swal2-container).swal2-noanimation {
+            background: rgba(0, 0, 0, .4)
+        }
+
+        div:where(.swal2-container).swal2-backdrop-hide {
+            background: rgba(0, 0, 0, 0) !important
+        }
+
+        div:where(.swal2-container).swal2-top-start,
+        div:where(.swal2-container).swal2-center-start,
+        div:where(.swal2-container).swal2-bottom-start {
+            grid-template-columns: minmax(0, 1fr) auto auto
+        }
+
+        div:where(.swal2-container).swal2-top,
+        div:where(.swal2-container).swal2-center,
+        div:where(.swal2-container).swal2-bottom {
+            grid-template-columns: auto minmax(0, 1fr) auto
+        }
+
+        div:where(.swal2-container).swal2-top-end,
+        div:where(.swal2-container).swal2-center-end,
+        div:where(.swal2-container).swal2-bottom-end {
+            grid-template-columns: auto auto minmax(0, 1fr)
+        }
+
+        div:where(.swal2-container).swal2-top-start>.swal2-popup {
+            align-self: start
+        }
+
+        div:where(.swal2-container).swal2-top>.swal2-popup {
+            grid-column: 2;
+            place-self: start center
+        }
+
+        div:where(.swal2-container).swal2-top-end>.swal2-popup,
+        div:where(.swal2-container).swal2-top-right>.swal2-popup {
+            grid-column: 3;
+            place-self: start end
+        }
+
+        div:where(.swal2-container).swal2-center-start>.swal2-popup,
+        div:where(.swal2-container).swal2-center-left>.swal2-popup {
+            grid-row: 2;
+            align-self: center
+        }
+
+        div:where(.swal2-container).swal2-center>.swal2-popup {
+            grid-column: 2;
+            grid-row: 2;
+            place-self: center center
+        }
+
+        div:where(.swal2-container).swal2-center-end>.swal2-popup,
+        div:where(.swal2-container).swal2-center-right>.swal2-popup {
+            grid-column: 3;
+            grid-row: 2;
+            place-self: center end
+        }
+
+        div:where(.swal2-container).swal2-bottom-start>.swal2-popup,
+        div:where(.swal2-container).swal2-bottom-left>.swal2-popup {
+            grid-column: 1;
+            grid-row: 3;
+            align-self: end
+        }
+
+        div:where(.swal2-container).swal2-bottom>.swal2-popup {
+            grid-column: 2;
+            grid-row: 3;
+            place-self: end center
+        }
+
+        div:where(.swal2-container).swal2-bottom-end>.swal2-popup,
+        div:where(.swal2-container).swal2-bottom-right>.swal2-popup {
+            grid-column: 3;
+            grid-row: 3;
+            place-self: end end
+        }
+
+        div:where(.swal2-container).swal2-grow-row>.swal2-popup,
+        div:where(.swal2-container).swal2-grow-fullscreen>.swal2-popup {
+            grid-column: 1/4;
+            width: 100%
+        }
+
+        div:where(.swal2-container).swal2-grow-column>.swal2-popup,
+        div:where(.swal2-container).swal2-grow-fullscreen>.swal2-popup {
+            grid-row: 1/4;
+            align-self: stretch
+        }
+
+        div:where(.swal2-container).swal2-no-transition {
+            transition: none !important
+        }
+
+        div:where(.swal2-container) div:where(.swal2-popup) {
+            display: none;
+            position: relative;
+            box-sizing: border-box;
+            grid-template-columns: minmax(0, 100%);
+            width: 32em;
+            max-width: 100%;
+            padding: 0 0 1.25em;
+            border: none;
+            border-radius: 5px;
+            background: #fff;
+            color: #545454;
+            font-family: inherit;
+            font-size: 1rem
+        }
+
+        div:where(.swal2-container) div:where(.swal2-popup):focus {
+            outline: none
+        }
+
+        div:where(.swal2-container) div:where(.swal2-popup).swal2-loading {
+            overflow-y: hidden
+        }
+
+        div:where(.swal2-container) h2:where(.swal2-title) {
+            position: relative;
+            max-width: 100%;
+            margin: 0;
+            padding: .8em 1em 0;
+            color: inherit;
+            font-size: 1.875em;
+            font-weight: 600;
+            text-align: center;
+            text-transform: none;
+            word-wrap: break-word
+        }
+
+        div:where(.swal2-container) div:where(.swal2-actions) {
+            display: flex;
+            z-index: 1;
+            box-sizing: border-box;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            width: auto;
+            margin: 1.25em auto 0;
+            padding: 0
+        }
+
+        div:where(.swal2-container) div:where(.swal2-actions):not(.swal2-loading) .swal2-styled[disabled] {
+            opacity: .4
+        }
+
+        div:where(.swal2-container) div:where(.swal2-actions):not(.swal2-loading) .swal2-styled:hover {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1))
+        }
+
+        div:where(.swal2-container) div:where(.swal2-actions):not(.swal2-loading) .swal2-styled:active {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2))
+        }
+
+        div:where(.swal2-container) div:where(.swal2-loader) {
+            display: none;
+            align-items: center;
+            justify-content: center;
+            width: 2.2em;
+            height: 2.2em;
+            margin: 0 1.875em;
+            animation: swal2-rotate-loading 1.5s linear 0s infinite normal;
+            border-width: .25em;
+            border-style: solid;
+            border-radius: 100%;
+            border-color: #2778c4 rgba(0, 0, 0, 0) #2778c4 rgba(0, 0, 0, 0)
+        }
+
+        div:where(.swal2-container) button:where(.swal2-styled) {
+            margin: .3125em;
+            padding: .625em 1.1em;
+            transition: box-shadow .1s;
+            box-shadow: 0 0 0 3px rgba(0, 0, 0, 0);
+            font-weight: 500
+        }
+
+        div:where(.swal2-container) button:where(.swal2-styled):not([disabled]) {
+            cursor: pointer
+        }
+
+        div:where(.swal2-container) button:where(.swal2-styled).swal2-confirm {
+            border: 0;
+            border-radius: .25em;
+            background: initial;
+            background-color: #7066e0;
+            color: #fff;
+            font-size: 1em
+        }
+
+        div:where(.swal2-container) button:where(.swal2-styled).swal2-confirm:focus {
+            box-shadow: 0 0 0 3px rgba(112, 102, 224, .5)
+        }
+
+        div:where(.swal2-container) button:where(.swal2-styled).swal2-deny {
+            border: 0;
+            border-radius: .25em;
+            background: initial;
+            background-color: #dc3741;
+            color: #fff;
+            font-size: 1em
+        }
+
+        div:where(.swal2-container) button:where(.swal2-styled).swal2-deny:focus {
+            box-shadow: 0 0 0 3px rgba(220, 55, 65, .5)
+        }
+
+        div:where(.swal2-container) button:where(.swal2-styled).swal2-cancel {
+            border: 0;
+            border-radius: .25em;
+            background: initial;
+            background-color: #6e7881;
+            color: #fff;
+            font-size: 1em
+        }
+
+        div:where(.swal2-container) button:where(.swal2-styled).swal2-cancel:focus {
+            box-shadow: 0 0 0 3px rgba(110, 120, 129, .5)
+        }
+
+        div:where(.swal2-container) button:where(.swal2-styled).swal2-default-outline:focus {
+            box-shadow: 0 0 0 3px rgba(100, 150, 200, .5)
+        }
+
+        div:where(.swal2-container) button:where(.swal2-styled):focus {
+            outline: none
+        }
+
+        div:where(.swal2-container) button:where(.swal2-styled)::-moz-focus-inner {
+            border: 0
+        }
+
+        div:where(.swal2-container) div:where(.swal2-footer) {
+            margin: 1em 0 0;
+            padding: 1em 1em 0;
+            border-top: 1px solid #eee;
+            color: inherit;
+            font-size: 1em;
+            text-align: center
+        }
+
+        div:where(.swal2-container) .swal2-timer-progress-bar-container {
+            position: absolute;
+            right: 0;
+            bottom: 0;
+            left: 0;
+            grid-column: auto !important;
+            overflow: hidden;
+            border-bottom-right-radius: 5px;
+            border-bottom-left-radius: 5px
+        }
+
+        div:where(.swal2-container) div:where(.swal2-timer-progress-bar) {
+            width: 100%;
+            height: .25em;
+            background: rgba(0, 0, 0, .2)
+        }
+
+        div:where(.swal2-container) img:where(.swal2-image) {
+            max-width: 100%;
+            margin: 2em auto 1em
+        }
+
+        div:where(.swal2-container) button:where(.swal2-close) {
+            z-index: 2;
+            align-items: center;
+            justify-content: center;
+            width: 1.2em;
+            height: 1.2em;
+            margin-top: 0;
+            margin-right: 0;
+            margin-bottom: -1.2em;
+            padding: 0;
+            overflow: hidden;
+            transition: color .1s, box-shadow .1s;
+            border: none;
+            border-radius: 5px;
+            background: rgba(0, 0, 0, 0);
+            color: #ccc;
+            font-family: monospace;
+            font-size: 2.5em;
+            cursor: pointer;
+            justify-self: end
+        }
+
+        div:where(.swal2-container) button:where(.swal2-close):hover {
+            transform: none;
+            background: rgba(0, 0, 0, 0);
+            color: #f27474
+        }
+
+        div:where(.swal2-container) button:where(.swal2-close):focus {
+            outline: none;
+            box-shadow: inset 0 0 0 3px rgba(100, 150, 200, .5)
+        }
+
+        div:where(.swal2-container) button:where(.swal2-close)::-moz-focus-inner {
+            border: 0
+        }
+
+        div:where(.swal2-container) .swal2-html-container {
+            z-index: 1;
+            justify-content: center;
+            margin: 1em 1.6em .3em;
+            padding: 0;
+            overflow: auto;
+            color: inherit;
+            font-size: 1.125em;
+            font-weight: normal;
+            line-height: normal;
+            text-align: center;
+            word-wrap: break-word;
+            word-break: break-word
+        }
+
+        div:where(.swal2-container) input:where(.swal2-input),
+        div:where(.swal2-container) input:where(.swal2-file),
+        div:where(.swal2-container) textarea:where(.swal2-textarea),
+        div:where(.swal2-container) select:where(.swal2-select),
+        div:where(.swal2-container) div:where(.swal2-radio),
+        div:where(.swal2-container) label:where(.swal2-checkbox) {
+            margin: 1em 2em 3px
+        }
+
+        div:where(.swal2-container) input:where(.swal2-input),
+        div:where(.swal2-container) input:where(.swal2-file),
+        div:where(.swal2-container) textarea:where(.swal2-textarea) {
+            box-sizing: border-box;
+            width: auto;
+            transition: border-color .1s, box-shadow .1s;
+            border: 1px solid #d9d9d9;
+            border-radius: .1875em;
+            background: rgba(0, 0, 0, 0);
+            box-shadow: inset 0 1px 1px rgba(0, 0, 0, .06), 0 0 0 3px rgba(0, 0, 0, 0);
+            color: inherit;
+            font-size: 1.125em
+        }
+
+        div:where(.swal2-container) input:where(.swal2-input).swal2-inputerror,
+        div:where(.swal2-container) input:where(.swal2-file).swal2-inputerror,
+        div:where(.swal2-container) textarea:where(.swal2-textarea).swal2-inputerror {
+            border-color: #f27474 !important;
+            box-shadow: 0 0 2px #f27474 !important
+        }
+
+        div:where(.swal2-container) input:where(.swal2-input):focus,
+        div:where(.swal2-container) input:where(.swal2-file):focus,
+        div:where(.swal2-container) textarea:where(.swal2-textarea):focus {
+            border: 1px solid #b4dbed;
+            outline: none;
+            box-shadow: inset 0 1px 1px rgba(0, 0, 0, .06), 0 0 0 3px rgba(100, 150, 200, .5)
+        }
+
+        div:where(.swal2-container) input:where(.swal2-input)::placeholder,
+        div:where(.swal2-container) input:where(.swal2-file)::placeholder,
+        div:where(.swal2-container) textarea:where(.swal2-textarea)::placeholder {
+            color: #ccc
+        }
+
+        div:where(.swal2-container) .swal2-range {
+            margin: 1em 2em 3px;
+            background: #fff
+        }
+
+        div:where(.swal2-container) .swal2-range input {
+            width: 80%
+        }
+
+        div:where(.swal2-container) .swal2-range output {
+            width: 20%;
+            color: inherit;
+            font-weight: 600;
+            text-align: center
+        }
+
+        div:where(.swal2-container) .swal2-range input,
+        div:where(.swal2-container) .swal2-range output {
+            height: 2.625em;
+            padding: 0;
+            font-size: 1.125em;
+            line-height: 2.625em
+        }
+
+        div:where(.swal2-container) .swal2-input {
+            height: 2.625em;
+            padding: 0 .75em
+        }
+
+        div:where(.swal2-container) .swal2-file {
+            width: 75%;
+            margin-right: auto;
+            margin-left: auto;
+            background: rgba(0, 0, 0, 0);
+            font-size: 1.125em
+        }
+
+        div:where(.swal2-container) .swal2-textarea {
+            height: 6.75em;
+            padding: .75em
+        }
+
+        div:where(.swal2-container) .swal2-select {
+            min-width: 50%;
+            max-width: 100%;
+            padding: .375em .625em;
+            background: rgba(0, 0, 0, 0);
+            color: inherit;
+            font-size: 1.125em
+        }
+
+        div:where(.swal2-container) .swal2-radio,
+        div:where(.swal2-container) .swal2-checkbox {
+            align-items: center;
+            justify-content: center;
+            background: #fff;
+            color: inherit
+        }
+
+        div:where(.swal2-container) .swal2-radio label,
+        div:where(.swal2-container) .swal2-checkbox label {
+            margin: 0 .6em;
+            font-size: 1.125em
+        }
+
+        div:where(.swal2-container) .swal2-radio input,
+        div:where(.swal2-container) .swal2-checkbox input {
+            flex-shrink: 0;
+            margin: 0 .4em
+        }
+
+        div:where(.swal2-container) label:where(.swal2-input-label) {
+            display: flex;
+            justify-content: center;
+            margin: 1em auto 0
+        }
+
+        div:where(.swal2-container) div:where(.swal2-validation-message) {
+            align-items: center;
+            justify-content: center;
+            margin: 1em 0 0;
+            padding: .625em;
+            overflow: hidden;
+            background: #f0f0f0;
+            color: #666;
+            font-size: 1em;
+            font-weight: 300
+        }
+
+        div:where(.swal2-container) div:where(.swal2-validation-message)::before {
+            content: "!";
+            display: inline-block;
+            width: 1.5em;
+            min-width: 1.5em;
+            height: 1.5em;
+            margin: 0 .625em;
+            border-radius: 50%;
+            background-color: #f27474;
+            color: #fff;
+            font-weight: 600;
+            line-height: 1.5em;
+            text-align: center
+        }
+
+        div:where(.swal2-container) .swal2-progress-steps {
+            flex-wrap: wrap;
+            align-items: center;
+            max-width: 100%;
+            margin: 1.25em auto;
+            padding: 0;
+            background: rgba(0, 0, 0, 0);
+            font-weight: 600
+        }
+
+        div:where(.swal2-container) .swal2-progress-steps li {
+            display: inline-block;
+            position: relative
+        }
+
+        div:where(.swal2-container) .swal2-progress-steps .swal2-progress-step {
+            z-index: 20;
+            flex-shrink: 0;
+            width: 2em;
+            height: 2em;
+            border-radius: 2em;
+            background: #2778c4;
+            color: #fff;
+            line-height: 2em;
+            text-align: center
+        }
+
+        div:where(.swal2-container) .swal2-progress-steps .swal2-progress-step.swal2-active-progress-step {
+            background: #2778c4
+        }
+
+        div:where(.swal2-container) .swal2-progress-steps .swal2-progress-step.swal2-active-progress-step~.swal2-progress-step {
+            background: #add8e6;
+            color: #fff
+        }
+
+        div:where(.swal2-container) .swal2-progress-steps .swal2-progress-step.swal2-active-progress-step~.swal2-progress-step-line {
+            background: #add8e6
+        }
+
+        div:where(.swal2-container) .swal2-progress-steps .swal2-progress-step-line {
+            z-index: 10;
+            flex-shrink: 0;
+            width: 2.5em;
+            height: .4em;
+            margin: 0 -1px;
+            background: #2778c4
+        }
+
+        div:where(.swal2-icon) {
+            position: relative;
+            box-sizing: content-box;
+            justify-content: center;
+            width: 5em;
+            height: 5em;
+            margin: 2.5em auto .6em;
+            border: 0.25em solid rgba(0, 0, 0, 0);
+            border-radius: 50%;
+            border-color: #000;
+            font-family: inherit;
+            line-height: 5em;
+            cursor: default;
+            user-select: none
+        }
+
+        div:where(.swal2-icon) .swal2-icon-content {
+            display: flex;
+            align-items: center;
+            font-size: 3.75em
+        }
+
+        div:where(.swal2-icon).swal2-error {
+            border-color: #f27474;
+            color: #f27474
+        }
+
+        div:where(.swal2-icon).swal2-error .swal2-x-mark {
+            position: relative;
+            flex-grow: 1
+        }
+
+        div:where(.swal2-icon).swal2-error [class^=swal2-x-mark-line] {
+            display: block;
+            position: absolute;
+            top: 2.3125em;
+            width: 2.9375em;
+            height: .3125em;
+            border-radius: .125em;
+            background-color: #f27474
+        }
+
+        div:where(.swal2-icon).swal2-error [class^=swal2-x-mark-line][class$=left] {
+            left: 1.0625em;
+            transform: rotate(45deg)
+        }
+
+        div:where(.swal2-icon).swal2-error [class^=swal2-x-mark-line][class$=right] {
+            right: 1em;
+            transform: rotate(-45deg)
+        }
+
+        div:where(.swal2-icon).swal2-error.swal2-icon-show {
+            animation: swal2-animate-error-icon .5s
+        }
+
+        div:where(.swal2-icon).swal2-error.swal2-icon-show .swal2-x-mark {
+            animation: swal2-animate-error-x-mark .5s
+        }
+
+        div:where(.swal2-icon).swal2-warning {
+            border-color: #facea8;
+            color: #f8bb86
+        }
+
+        div:where(.swal2-icon).swal2-warning.swal2-icon-show {
+            animation: swal2-animate-error-icon .5s
+        }
+
+        div:where(.swal2-icon).swal2-warning.swal2-icon-show .swal2-icon-content {
+            animation: swal2-animate-i-mark .5s
+        }
+
+        div:where(.swal2-icon).swal2-info {
+            border-color: #9de0f6;
+            color: #3fc3ee
+        }
+
+        div:where(.swal2-icon).swal2-info.swal2-icon-show {
+            animation: swal2-animate-error-icon .5s
+        }
+
+        div:where(.swal2-icon).swal2-info.swal2-icon-show .swal2-icon-content {
+            animation: swal2-animate-i-mark .8s
+        }
+
+        div:where(.swal2-icon).swal2-question {
+            border-color: #c9dae1;
+            color: #87adbd
+        }
+
+        div:where(.swal2-icon).swal2-question.swal2-icon-show {
+            animation: swal2-animate-error-icon .5s
+        }
+
+        div:where(.swal2-icon).swal2-question.swal2-icon-show .swal2-icon-content {
+            animation: swal2-animate-question-mark .8s
+        }
+
+        div:where(.swal2-icon).swal2-success {
+            border-color: #a5dc86;
+            color: #a5dc86
+        }
+
+        div:where(.swal2-icon).swal2-success [class^=swal2-success-circular-line] {
+            position: absolute;
+            width: 3.75em;
+            height: 7.5em;
+            transform: rotate(45deg);
+            border-radius: 50%
+        }
+
+        div:where(.swal2-icon).swal2-success [class^=swal2-success-circular-line][class$=left] {
+            top: -0.4375em;
+            left: -2.0635em;
+            transform: rotate(-45deg);
+            transform-origin: 3.75em 3.75em;
+            border-radius: 7.5em 0 0 7.5em
+        }
+
+        div:where(.swal2-icon).swal2-success [class^=swal2-success-circular-line][class$=right] {
+            top: -0.6875em;
+            left: 1.875em;
+            transform: rotate(-45deg);
+            transform-origin: 0 3.75em;
+            border-radius: 0 7.5em 7.5em 0
+        }
+
+        div:where(.swal2-icon).swal2-success .swal2-success-ring {
+            position: absolute;
+            z-index: 2;
+            top: -0.25em;
+            left: -0.25em;
+            box-sizing: content-box;
+            width: 100%;
+            height: 100%;
+            border: .25em solid rgba(165, 220, 134, .3);
+            border-radius: 50%
+        }
+
+        div:where(.swal2-icon).swal2-success .swal2-success-fix {
+            position: absolute;
+            z-index: 1;
+            top: .5em;
+            left: 1.625em;
+            width: .4375em;
+            height: 5.625em;
+            transform: rotate(-45deg)
+        }
+
+        div:where(.swal2-icon).swal2-success [class^=swal2-success-line] {
+            display: block;
+            position: absolute;
+            z-index: 2;
+            height: .3125em;
+            border-radius: .125em;
+            background-color: #a5dc86
+        }
+
+        div:where(.swal2-icon).swal2-success [class^=swal2-success-line][class$=tip] {
+            top: 2.875em;
+            left: .8125em;
+            width: 1.5625em;
+            transform: rotate(45deg)
+        }
+
+        div:where(.swal2-icon).swal2-success [class^=swal2-success-line][class$=long] {
+            top: 2.375em;
+            right: .5em;
+            width: 2.9375em;
+            transform: rotate(-45deg)
+        }
+
+        div:where(.swal2-icon).swal2-success.swal2-icon-show .swal2-success-line-tip {
+            animation: swal2-animate-success-line-tip .75s
+        }
+
+        div:where(.swal2-icon).swal2-success.swal2-icon-show .swal2-success-line-long {
+            animation: swal2-animate-success-line-long .75s
+        }
+
+        div:where(.swal2-icon).swal2-success.swal2-icon-show .swal2-success-circular-line-right {
+            animation: swal2-rotate-success-circular-line 4.25s ease-in
+        }
+
+        [class^=swal2] {
+            -webkit-tap-highlight-color: rgba(0, 0, 0, 0)
+        }
+
+        .swal2-show {
+            animation: swal2-show .3s
+        }
+
+        .swal2-hide {
+            animation: swal2-hide .15s forwards
+        }
+
+        .swal2-noanimation {
+            transition: none
+        }
+
+        .swal2-scrollbar-measure {
+            position: absolute;
+            top: -9999px;
+            width: 50px;
+            height: 50px;
+            overflow: scroll
+        }
+
+        .swal2-rtl .swal2-close {
+            margin-right: initial;
+            margin-left: 0
+        }
+
+        .swal2-rtl .swal2-timer-progress-bar {
+            right: 0;
+            left: auto
+        }
+
+        @keyframes swal2-toast-show {
+            0% {
+                transform: translateY(-0.625em) rotateZ(2deg)
+            }
+
+            33% {
+                transform: translateY(0) rotateZ(-2deg)
+            }
+
+            66% {
+                transform: translateY(0.3125em) rotateZ(2deg)
+            }
+
+            100% {
+                transform: translateY(0) rotateZ(0deg)
+            }
+        }
+
+        @keyframes swal2-toast-hide {
+            100% {
+                transform: rotateZ(1deg);
+                opacity: 0
+            }
+        }
+
+        @keyframes swal2-toast-animate-success-line-tip {
+            0% {
+                top: .5625em;
+                left: .0625em;
+                width: 0
+            }
+
+            54% {
+                top: .125em;
+                left: .125em;
+                width: 0
+            }
+
+            70% {
+                top: .625em;
+                left: -0.25em;
+                width: 1.625em
+            }
+
+            84% {
+                top: 1.0625em;
+                left: .75em;
+                width: .5em
+            }
+
+            100% {
+                top: 1.125em;
+                left: .1875em;
+                width: .75em
+            }
+        }
+
+        @keyframes swal2-toast-animate-success-line-long {
+            0% {
+                top: 1.625em;
+                right: 1.375em;
+                width: 0
+            }
+
+            65% {
+                top: 1.25em;
+                right: .9375em;
+                width: 0
+            }
+
+            84% {
+                top: .9375em;
+                right: 0;
+                width: 1.125em
+            }
+
+            100% {
+                top: .9375em;
+                right: .1875em;
+                width: 1.375em
+            }
+        }
+
+        @keyframes swal2-show {
+            0% {
+                transform: scale(0.7)
+            }
+
+            45% {
+                transform: scale(1.05)
+            }
+
+            80% {
+                transform: scale(0.95)
+            }
+
+            100% {
+                transform: scale(1)
+            }
+        }
+
+        @keyframes swal2-hide {
+            0% {
+                transform: scale(1);
+                opacity: 1
+            }
+
+            100% {
+                transform: scale(0.5);
+                opacity: 0
+            }
+        }
+
+        @keyframes swal2-animate-success-line-tip {
+            0% {
+                top: 1.1875em;
+                left: .0625em;
+                width: 0
+            }
+
+            54% {
+                top: 1.0625em;
+                left: .125em;
+                width: 0
+            }
+
+            70% {
+                top: 2.1875em;
+                left: -0.375em;
+                width: 3.125em
+            }
+
+            84% {
+                top: 3em;
+                left: 1.3125em;
+                width: 1.0625em
+            }
+
+            100% {
+                top: 2.8125em;
+                left: .8125em;
+                width: 1.5625em
+            }
+        }
+
+        @keyframes swal2-animate-success-line-long {
+            0% {
+                top: 3.375em;
+                right: 2.875em;
+                width: 0
+            }
+
+            65% {
+                top: 3.375em;
+                right: 2.875em;
+                width: 0
+            }
+
+            84% {
+                top: 2.1875em;
+                right: 0;
+                width: 3.4375em
+            }
+
+            100% {
+                top: 2.375em;
+                right: .5em;
+                width: 2.9375em
+            }
+        }
+
+        @keyframes swal2-rotate-success-circular-line {
+            0% {
+                transform: rotate(-45deg)
+            }
+
+            5% {
+                transform: rotate(-45deg)
+            }
+
+            12% {
+                transform: rotate(-405deg)
+            }
+
+            100% {
+                transform: rotate(-405deg)
+            }
+        }
+
+        @keyframes swal2-animate-error-x-mark {
+            0% {
+                margin-top: 1.625em;
+                transform: scale(0.4);
+                opacity: 0
+            }
+
+            50% {
+                margin-top: 1.625em;
+                transform: scale(0.4);
+                opacity: 0
+            }
+
+            80% {
+                margin-top: -0.375em;
+                transform: scale(1.15)
+            }
+
+            100% {
+                margin-top: 0;
+                transform: scale(1);
+                opacity: 1
+            }
+        }
+
+        @keyframes swal2-animate-error-icon {
+            0% {
+                transform: rotateX(100deg);
+                opacity: 0
+            }
+
+            100% {
+                transform: rotateX(0deg);
+                opacity: 1
+            }
+        }
+
+        @keyframes swal2-rotate-loading {
+            0% {
+                transform: rotate(0deg)
+            }
+
+            100% {
+                transform: rotate(360deg)
+            }
+        }
+
+        @keyframes swal2-animate-question-mark {
+            0% {
+                transform: rotateY(-360deg)
+            }
+
+            100% {
+                transform: rotateY(0)
+            }
+        }
+
+        @keyframes swal2-animate-i-mark {
+            0% {
+                transform: rotateZ(45deg);
+                opacity: 0
+            }
+
+            25% {
+                transform: rotateZ(-25deg);
+                opacity: .4
+            }
+
+            50% {
+                transform: rotateZ(15deg);
+                opacity: .8
+            }
+
+            75% {
+                transform: rotateZ(-5deg);
+                opacity: 1
+            }
+
+            100% {
+                transform: rotateX(0);
+                opacity: 1
+            }
+        }
+
+        body.swal2-shown:not(.swal2-no-backdrop):not(.swal2-toast-shown) {
+            overflow: hidden
+        }
+
+        body.swal2-height-auto {
+            height: auto !important
+        }
+
+        body.swal2-no-backdrop .swal2-container {
+            background-color: rgba(0, 0, 0, 0) !important;
+            pointer-events: none
+        }
+
+        body.swal2-no-backdrop .swal2-container .swal2-popup {
+            pointer-events: all
+        }
+
+        body.swal2-no-backdrop .swal2-container .swal2-modal {
+            box-shadow: 0 0 10px rgba(0, 0, 0, .4)
+        }
+
+        @media print {
+            body.swal2-shown:not(.swal2-no-backdrop):not(.swal2-toast-shown) {
+                overflow-y: scroll !important
+            }
+
+            body.swal2-shown:not(.swal2-no-backdrop):not(.swal2-toast-shown)>[aria-hidden=true] {
+                display: none
+            }
+
+            body.swal2-shown:not(.swal2-no-backdrop):not(.swal2-toast-shown) .swal2-container {
+                position: static !important
+            }
+        }
+
+        body.swal2-toast-shown .swal2-container {
+            box-sizing: border-box;
+            width: 360px;
+            max-width: 100%;
+            background-color: rgba(0, 0, 0, 0);
+            pointer-events: none
+        }
+
+        body.swal2-toast-shown .swal2-container.swal2-top {
+            inset: 0 auto auto 50%;
+            transform: translateX(-50%)
+        }
+
+        body.swal2-toast-shown .swal2-container.swal2-top-end,
+        body.swal2-toast-shown .swal2-container.swal2-top-right {
+            inset: 0 0 auto auto
+        }
+
+        body.swal2-toast-shown .swal2-container.swal2-top-start,
+        body.swal2-toast-shown .swal2-container.swal2-top-left {
+            inset: 0 auto auto 0
+        }
+
+        body.swal2-toast-shown .swal2-container.swal2-center-start,
+        body.swal2-toast-shown .swal2-container.swal2-center-left {
+            inset: 50% auto auto 0;
+            transform: translateY(-50%)
+        }
+
+        body.swal2-toast-shown .swal2-container.swal2-center {
+            inset: 50% auto auto 50%;
+            transform: translate(-50%, -50%)
+        }
+
+        body.swal2-toast-shown .swal2-container.swal2-center-end,
+        body.swal2-toast-shown .swal2-container.swal2-center-right {
+            inset: 50% 0 auto auto;
+            transform: translateY(-50%)
+        }
+
+        body.swal2-toast-shown .swal2-container.swal2-bottom-start,
+        body.swal2-toast-shown .swal2-container.swal2-bottom-left {
+            inset: auto auto 0 0
+        }
+
+        body.swal2-toast-shown .swal2-container.swal2-bottom {
+            inset: auto auto 0 50%;
+            transform: translateX(-50%)
+        }
+
+        body.swal2-toast-shown .swal2-container.swal2-bottom-end,
+        body.swal2-toast-shown .swal2-container.swal2-bottom-right {
+            inset: auto 0 0 auto
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdn.salla.network/fonts/pingarlt.css?v=2.0.5" data-theme-font="true">
+    <link rel="preload" href="https://www.googletagmanager.com/gtm.js?id=GTM-TGFC6FV" as="script">
+    <link rel="preload" href="https://www.googletagmanager.com/gtm.js?id=GTM-NGTLZ9CD" as="script">
+    <title>بداية - صفحة هبوط رقم (3)</title>
+    <link rel="canonical" href="https://rhondaflowers.com/ar/pages/lp1304367330/57070979" data-rh="true">
+    <link rel="icon" type="image/png"
+        href="https://cdn.salla.sa/cdn-cgi/image/fit=scale-down,width=400,height=400,onerror=redirect,format=auto/ZYngQn/2HGuJ3D7OY8nfoW6REOClWGG4WaZ8wTBdhNyHM32.png"
+        data-rh="true">
+    <meta name="description" content="&lt;p&gt;متجر ورد وهدايا&lt;/p&gt;" data-rh="true">
+    <meta property="og:description" content="&lt;p&gt;متجر ورد وهدايا&lt;/p&gt;" data-rh="true">
+    <meta property="og:type" content="product" data-rh="true">
+    <meta property="og:url" content="https://rhondaflowers.com/ar/pages/lp1304367330/57070979" data-rh="true">
+    <meta property="og:image:width" content="600" data-rh="true">
+    <meta property="og:image:height" content="300" data-rh="true">
+    <meta name="twitter:description" content="&lt;p&gt;متجر ورد وهدايا&lt;/p&gt;" data-rh="true">
+    <meta name="twitter:card" content="summary_large_image" data-rh="true">
+    <meta name="twitter:url" content="https://rhondaflowers.com/ar/pages/lp1304367330/57070979" data-rh="true">
+    <link rel="preload"
+        href="https://cdn.files.salla.network/homepage/1845328656/d0bb6cf0-4a46-4958-8be4-76a54e5c77b4.webp" as="image"
+        fetchpriority="high">
+    <link rel="preload" href="https://cdn.salla.network/images/themes/landing-page/default-certi-logo-1.png" as="image"
+        fetchpriority="high">
+    <link rel="preload" href="https://cdn.salla.network/images/themes/landing-page/default-certi-logo-2.png" as="image"
+        fetchpriority="high">
+    <link rel="preload" href="https://cdn.salla.network/images/themes/landing-page/default-certi-logo-3.png" as="image"
+        fetchpriority="high">
+    <meta property="og:title" content="هنوفيرين شوكلت" data-rh="true">
+    <meta property="og:image"
+        content="https://cdn.salla.sa/ZYngQn/103c9555-8411-41e2-84a5-5a6ca91a6a0d-500x500-d07UTzvgsSiQ9gjSmyvKlhxKmgj3oZhQtcSRJlVY.jpg"
+        data-rh="true">
+    <meta name="twitter:image"
+        content="https://cdn.salla.sa/ZYngQn/103c9555-8411-41e2-84a5-5a6ca91a6a0d-500x500-d07UTzvgsSiQ9gjSmyvKlhxKmgj3oZhQtcSRJlVY.jpg"
+        data-rh="true">
+    <meta name="twitter:title" content="هنوفيرين شوكلت" data-rh="true">
+    <script type="application/ld+json" data-rh="true">
+        {
+            "@context": "https://schema.org",
+            "@type": "Product",
+            "name": "هنوفيرين شوكلت",
+            "description": "<p class=\"ql-align-right text-right\">شوكولاتة هنوفيرين مكس براند هي تشكيلة فاخرة ومتنوعة من الشوكولاتة الفاخرة تحتوي على 42 قطعه وهي مزيج غني من النكهات والقوامات المختلفة مثل الشوكولاتة الداكنة والبيضاء، مع إضافات مثل المكسرات بأنواعها، قطع الكراميل الناعمة، والبسكويت المقرمش، وبعضها يحتوي على التوت أو الرز المقرمش.</p><p class=\"ql-align-right\"><br></p><p class=\"ql-align-right text-right\">التغليف : تأتي في تغليف أنيق وراقٍ، مما يجعلها هدية مثالية للمناسبات الخاصة، وتتميز بجودة تصنيعها العالية وحرفيتها الدقيقة.&nbsp;</p><p class=\"ql-align-right\"><br></p><p class=\"ql-align-right text-right\">الشكل النهائي : يوضع الورد بمختلف اللوان في اعلى صندوق الشوكولاتة وياتي بتنسيق انيق متعدد مع اضافات جماليه من الاكسسوار الطبيعي&nbsp;</p><p class=\"ql-align-right\"><br></p><p class=\"ql-align-right text-right\">ملاحظة : لون الصندوق قد يختلف عن الصورة وياتي حسب المتوفر لدى هنوفيرين ولا يحق للعميل رفض استلام الطلب بسبب ذالك</p><p><br></p>",
+            "image": "https://cdn.salla.sa/ZYngQn/103c9555-8411-41e2-84a5-5a6ca91a6a0d-500x500-d07UTzvgsSiQ9gjSmyvKlhxKmgj3oZhQtcSRJlVY.jpg",
+            "url": "https://rhondaflowers.com/ar/xvDnXGe",
+            "sku": 1737694539,
+            "offers": {
+                "@type": "Offer",
+                "priceCurrency": "SAR",
+                "price": 289,
+                "availability": "https://schema.org/InStock",
+                "url": "https://rhondaflowers.com/ar/xvDnXGe"
+            },
+            "brand": {
+                "@type": "Brand",
+                "name": "Default"
+            }
+        }
+    </script>
+    <style>
+        .s-hidden {
+            display: none;
+        }
+
+        salla-mini-checkout-modal {
+            position: fixed;
+            top: 0px;
+            right: 0px;
+            bottom: 0px;
+            left: 0px;
+            z-index: 200;
+            overflow: hidden;
+            min-height: 250px;
+        }
+
+        iframe {
+            -moz-transition: height 0.3s, opacity 0.3s;
+            -ms-transition: height 0.3s, opacity 0.3s;
+            -o-transition: height 0.3s, opacity 0.3s;
+            -webkit-transition: height 0.3s, opacity 0.3s;
+            transition: height 0.3s, opacity 0.3s;
+            min-height: 250px;
+            opacity: 1;
+        }
+
+        iframe.transitioning {
+            opacity: 0;
+        }
+
+        .s-loading::after {
+            content: '';
+            display: block;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 40px;
+            height: 40px;
+            border: 4px solid #b51a00;
+            border-top: 4px solid transparent;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            transform: translate(-50%, -50%);
+        }
+
+        @keyframes spin {
+            0% {
+                transform: translate(-50%, -50%) rotate(0deg);
+            }
+
+            100% {
+                transform: translate(-50%, -50%) rotate(360deg);
+            }
+        }
+    </style>
+    <link rel="stylesheet" type="text/css" href="https://cdn.salla.network/fonts/pingarlt.css?v=1.0">
+    <style>
+        .picker_wrapper.no_alpha .picker_alpha {
+            display: none
+        }
+
+        .picker_wrapper.no_editor .picker_editor {
+            position: absolute;
+            z-index: -1;
+            opacity: 0
+        }
+
+        .picker_wrapper.no_cancel .picker_cancel {
+            display: none
+        }
+
+        .layout_default.picker_wrapper {
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: space-between;
+            align-items: stretch;
+            font-size: 10px;
+            width: 25em;
+            padding: .5em
+        }
+
+        .layout_default.picker_wrapper input,
+        .layout_default.picker_wrapper button {
+            font-size: 1rem
+        }
+
+        .layout_default.picker_wrapper>* {
+            margin: .5em
+        }
+
+        .layout_default.picker_wrapper::before {
+            content: "";
+            display: block;
+            width: 100%;
+            height: 0;
+            order: 1
+        }
+
+        .layout_default .picker_slider,
+        .layout_default .picker_selector {
+            padding: 1em
+        }
+
+        .layout_default .picker_hue {
+            width: 100%
+        }
+
+        .layout_default .picker_sl {
+            flex: 1 1 auto
+        }
+
+        .layout_default .picker_sl::before {
+            content: "";
+            display: block;
+            padding-bottom: 100%
+        }
+
+        .layout_default .picker_editor {
+            order: 1;
+            width: 6.5rem
+        }
+
+        .layout_default .picker_editor input {
+            width: 100%;
+            height: 100%
+        }
+
+        .layout_default .picker_sample {
+            order: 1;
+            flex: 1 1 auto
+        }
+
+        .layout_default .picker_done,
+        .layout_default .picker_cancel {
+            order: 1
+        }
+
+        .picker_wrapper {
+            box-sizing: border-box;
+            background: #f2f2f2;
+            box-shadow: 0 0 0 1px silver;
+            cursor: default;
+            font-family: sans-serif;
+            color: #444;
+            pointer-events: auto
+        }
+
+        .picker_wrapper:focus {
+            outline: none
+        }
+
+        .picker_wrapper button,
+        .picker_wrapper input {
+            box-sizing: border-box;
+            border: none;
+            box-shadow: 0 0 0 1px silver;
+            outline: none
+        }
+
+        .picker_wrapper button:focus,
+        .picker_wrapper button:active,
+        .picker_wrapper input:focus,
+        .picker_wrapper input:active {
+            box-shadow: 0 0 2px 1px #1e90ff
+        }
+
+        .picker_wrapper button {
+            padding: .4em .6em;
+            cursor: pointer;
+            background-color: #f5f5f5;
+            background-image: linear-gradient(0deg, gainsboro, transparent)
+        }
+
+        .picker_wrapper button:active {
+            background-image: linear-gradient(0deg, transparent, gainsboro)
+        }
+
+        .picker_wrapper button:hover {
+            background-color: #fff
+        }
+
+        .picker_selector {
+            position: absolute;
+            z-index: 1;
+            display: block;
+            -webkit-transform: translate(-50%, -50%);
+            transform: translate(-50%, -50%);
+            border: 2px solid #fff;
+            border-radius: 100%;
+            box-shadow: 0 0 3px 1px #67b9ff;
+            background: currentColor;
+            cursor: pointer
+        }
+
+        .picker_slider .picker_selector {
+            border-radius: 2px
+        }
+
+        .picker_hue {
+            position: relative;
+            background-image: linear-gradient(90deg, red, yellow, lime, cyan, blue, magenta, red);
+            box-shadow: 0 0 0 1px silver
+        }
+
+        .picker_sl {
+            position: relative;
+            box-shadow: 0 0 0 1px silver;
+            background-image: linear-gradient(180deg, white, rgba(255, 255, 255, 0) 50%), linear-gradient(0deg, black, rgba(0, 0, 0, 0) 50%), linear-gradient(90deg, #808080, rgba(128, 128, 128, 0))
+        }
+
+        .picker_alpha,
+        .picker_sample {
+            position: relative;
+            background: linear-gradient(45deg, lightgrey 25%, transparent 25%, transparent 75%, lightgrey 75%) 0 0/2em 2em, linear-gradient(45deg, lightgrey 25%, white 25%, white 75%, lightgrey 75%) 1em 1em/2em 2em;
+            box-shadow: 0 0 0 1px silver
+        }
+
+        .picker_alpha .picker_selector,
+        .picker_sample .picker_selector {
+            background: none
+        }
+
+        .picker_editor input {
+            font-family: monospace;
+            padding: .2em .4em
+        }
+
+        .picker_sample::before {
+            content: "";
+            position: absolute;
+            display: block;
+            width: 100%;
+            height: 100%;
+            background: currentColor
+        }
+
+        .picker_arrow {
+            position: absolute;
+            z-index: -1
+        }
+
+        .picker_wrapper.popup {
+            position: absolute;
+            z-index: 2;
+            margin: 1.5em
+        }
+
+        .picker_wrapper.popup,
+        .picker_wrapper.popup .picker_arrow::before,
+        .picker_wrapper.popup .picker_arrow::after {
+            background: #f2f2f2;
+            box-shadow: 0 0 10px 1px rgba(0, 0, 0, .4)
+        }
+
+        .picker_wrapper.popup .picker_arrow {
+            width: 3em;
+            height: 3em;
+            margin: 0
+        }
+
+        .picker_wrapper.popup .picker_arrow::before,
+        .picker_wrapper.popup .picker_arrow::after {
+            content: "";
+            display: block;
+            position: absolute;
+            top: 0;
+            left: 0;
+            z-index: -99
+        }
+
+        .picker_wrapper.popup .picker_arrow::before {
+            width: 100%;
+            height: 100%;
+            -webkit-transform: skew(45deg);
+            transform: skew(45deg);
+            -webkit-transform-origin: 0 100%;
+            transform-origin: 0 100%
+        }
+
+        .picker_wrapper.popup .picker_arrow::after {
+            width: 150%;
+            height: 150%;
+            box-shadow: none
+        }
+
+        .popup.popup_top {
+            bottom: 100%;
+            left: 0
+        }
+
+        .popup.popup_top .picker_arrow {
+            bottom: 0;
+            left: 0;
+            -webkit-transform: rotate(-90deg);
+            transform: rotate(-90deg)
+        }
+
+        .popup.popup_bottom {
+            top: 100%;
+            left: 0
+        }
+
+        .popup.popup_bottom .picker_arrow {
+            top: 0;
+            left: 0;
+            -webkit-transform: rotate(90deg) scale(1, -1);
+            transform: rotate(90deg) scale(1, -1)
+        }
+
+        .popup.popup_left {
+            top: 0;
+            right: 100%
+        }
+
+        .popup.popup_left .picker_arrow {
+            top: 0;
+            right: 0;
+            -webkit-transform: scale(-1, 1);
+            transform: scale(-1, 1)
+        }
+
+        .popup.popup_right {
+            top: 0;
+            left: 100%
+        }
+
+        .popup.popup_right .picker_arrow {
+            top: 0;
+            left: 0
+        }
+    </style>
+</head>
+
+<body>
+    <script src="main.js"></script>
+    <script async=""
+        src="https://cdn.assets.salla.network/theme-landing-page/master/_next/static/chunks/webpack-1491662685cfe890.js"
+        type="text/javascript"></script>
+    <script type="text/javascript">
+        (self.__next_f = self.__next_f || []).push([0]);
+        self.__next_f.push([2, null])
+    </script>
+    <script type="text/javascript">
+        self.__next_f.push([1,
+            "1:HL[\"https://cdn.assets.salla.network/theme-landing-page/master/_next/static/css/f27926702c5a94ec.css\",\"style\"]\n"
+        ])
+    </script>
+    <script type="text/javascript">
+        self.__next_f.push([1,
+            "2:I[5751,[],\"\"]\n4:I[6513,[],\"ClientPageRoot\"]\n5:I[8123,[\"9461\",\"static/chunks/41ade5dc-c23821a8bd310206.js\",\"9086\",\"static/chunks/9086-6c4e9caabc96edb3.js\",\"7138\",\"static/chunks/7138-4ee43c08cad3227f.js\",\"801\",\"static/chunks/801-5ad6b10aa893a6e9.js\",\"1931\",\"static/chunks/app/page-4162052c27558b52.js\"],\"default\"]\n8:I[6130,[],\"\"]\n9:[]\n0:[[[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"https://cdn.assets.salla.network/theme-landing-page/master/_next/static/css/f27926702c5a94ec.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\"}]],[\"$\",\"$L2\",null,{\"buildId\":\"CEzW4QcO7lBtoG-y-ShbF\",\"assetPrefix\":\"https://cdn.assets.salla.network/theme-landing-page/master\",\"initialCanonicalUrl\":\"/\",\"initialTree\":[\"\",{\"children\":[\"__PAGE__\",{}]},\"$undefined\",\"$undefined\",true],\"initialSeedData\":[\"\",{\"children\":[\"__PAGE__\",{},[[\"$L3\",[\"$\",\"$L4\",null,{\"props\":{\"params\":{},\"searchParams\":{}},\"Component\":\"$5\"}]],null],null]},[\"$L6\",null],null],\"couldBeIntercepted\":false,\"initialHead\":[false,\"$L7\"],\"globalErrorComponent\":\"$8\",\"missingSlots\":\"$W9\"}]]\n"
+        ])
+    </script>
+    <script type="text/javascript">
+        self.__next_f.push([1,
+            "a:I[9777,[\"9461\",\"static/chunks/41ade5dc-c23821a8bd310206.js\",\"1890\",\"static/chunks/d110e946-061938ba0461a2f4.js\",\"9086\",\"static/chunks/9086-6c4e9caabc96edb3.js\",\"9426\",\"static/chunks/9426-eead71c35c63d547.js\",\"801\",\"static/chunks/801-5ad6b10aa893a6e9.js\",\"3185\",\"static/chunks/app/layout-3a761521e09f1677.js\"],\"TwilightProvider\"]\nb:I[3672,[\"9461\",\"static/chunks/41ade5dc-c23821a8bd310206.js\",\"1890\",\"static/chunks/d110e946-061938ba0461a2f4.js\",\"9086\",\"static/chunks/9086-6c4e9caabc96edb3.js\",\"9426\",\"static/chunks/9426-eead71c35c63d547.js\",\"801\",\"static/chunks/801-5ad6b10aa893a6e9.js\",\"3185\",\"static/chunks/app/layout-3a761521e09f1677.js\"],\"GlobalContextProvider\"]\nc:I[4655,[\"9461\",\"static/chunks/41ade5dc-c23821a8bd310206.js\",\"1890\",\"static/chunks/d110e946-061938ba0461a2f4.js\",\"9086\",\"static/chunks/9086-6c4e9caabc96edb3.js\",\"9426\",\"static/chunks/9426-eead71c35c63d547.js\",\"801\",\"static/chunks/801-5ad6b10aa893a6e9.js\",\"3185\",\"static/chunks/app/layout-3a761521e09f1677.js\"],\"ReactHelmetProvider\"]\nd:I[9275,[],\"\"]\ne:I[2446,[\"7601\",\"static/chunks/app/error-e328347f4757f82c.js\"],\"default\"]\nf:I[1343,[],\"\"]\n10:I[618,[\"9160\",\"static/chunks/app/not-found-faae8073c51af964.js\"],\"default\"]\n11:I[4080,[\"9461\",\"static/chunks/41ade5dc-c23821a8bd310206.js\",\"1890\",\"static/chunks/d110e946-061938ba0461a2f4.js\",\"9086\",\"static/chunks/9086-6c4e9caabc96edb3.js\",\"9426\",\"static/chunks/9426-eead71c35c63d547.js\",\"801\",\"static/chunks/801-5ad6b10aa893a6e9.js\",\"3185\",\"static/chunks/app/layout-3a761521e09f1677.js\"],\"\"]\n6:[\"$\",\"html\",null,{\"lang\":\"ar\",\"dir\":\"rtl\",\"children\":[[\"$\",\"body\",null,{\"children\":[\"$\",\"$La\",null,{\"children\":[\"$\",\"$Lb\",null,{\"children\":[\"$\",\"$Lc\",null,{\"children\":[\"$\",\"$Ld\",null,{\"parallelRouterKey\":\"children\",\"segmentPath\":[\"children\"],\"error\":\"$e\",\"errorStyles\":[],\"errorScripts\":[],\"template\":[\"$\",\"$Lf\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":[\"$\",\"$L10\",null,{}],\"notFoundStyles\":[],\"styles\":null}]}]}]}]}],[\"$\",\"$L11\",null,{\"src\":\"https://cdn.assets.salla.network/prod/@salla.sa/fast-checkou"
+        ])
+    </script>
+    <script type="text/javascript">
+        self.__next_f.push([1,
+            "t-widget/v0.0.14/widget.esm.js\",\"type\":\"module\"}]]}]\n7:[[\"$\",\"meta\",\"0\",{\"name\":\"viewport\",\"content\":\"width=device-width, initial-scale=1\"}],[\"$\",\"meta\",\"1\",{\"charSet\":\"utf-8\"}]]\n3:null\n"
+        ])
+    </script>
+    <script>
+        (function () {
+            function c() {
+                var b = a.contentDocument || a.contentWindow.document;
+                if (b) {
+                    var d = b.createElement('script');
+                    d.innerHTML =
+                        "window.__CF$cv$params={r:'9a3b75b0f5af5570',t:'MTc2NDAxNDA4Mi4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";
+                    b.getElementsByTagName('head')[0].appendChild(d)
+                }
+            }
+            if (document.body) {
+                var a = document.createElement('iframe');
+                a.height = 1;
+                a.width = 1;
+                a.style.position = 'absolute';
+                a.style.top = 0;
+                a.style.left = 0;
+                a.style.border = 'none';
+                a.style.visibility = 'hidden';
+                document.body.appendChild(a);
+                if ('loading' !== document.readyState) c();
+                else if (window.addEventListener) document.addEventListener('DOMContentLoaded', c);
+                else {
+                    var e = document.onreadystatechange || function () {};
+                    document.onreadystatechange = function (b) {
+                        e(b);
+                        'loading' !== document.readyState && (document.onreadystatechange = e, c())
+                    }
+                }
+            }
+        })();
+    </script><iframe height="1" width="1"
+        style="position: absolute; top: 0px; left: 0px; border: none; visibility: hidden;"></iframe>
+    <script defer=""
+        src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015"
+        integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ=="
+        data-cf-beacon="{&quot;rayId&quot;:&quot;9a3b75b05d335052&quot;,&quot;serverTiming&quot;:{&quot;name&quot;:{&quot;cfExtPri&quot;:true,&quot;cfEdge&quot;:true,&quot;cfOrigin&quot;:true,&quot;cfL4&quot;:true,&quot;cfSpeedBrain&quot;:true,&quot;cfCacheStatus&quot;:true}},&quot;version&quot;:&quot;2025.9.1&quot;,&quot;token&quot;:&quot;0ba4cd7067784c07aa8f5f733dd0f1a2&quot;}"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.assets.salla.network/prod/@salla.sa/fast-checkout-widget/v0.0.14/widget.esm.js"
+        type="module" data-nscript="afterInteractive"></script>
+    <next-route-announcer style="position: absolute;"></next-route-announcer>
+    <link rel="stylesheet" href="https://cdn.salla.network/fonts/pingarlt.css?v=2.0.5">
+    <link rel="stylesheet"
+        href="https://cdn.assets.salla.network/themes/customization/1845328656/lp/57070979.css?v=17640124961">
+    <script src="https://cdn.assets.salla.network/themes/customization/1845328656/lp/57070979.js?v=17640133101"
+        data-nscript="afterInteractive"></script>
+    <script id="_next-gtm-init" data-nscript="afterInteractive">
+        (function (w, l) {
+            w[l] = w[l] || [];
+            w[l].push({
+                'gtm.start': new Date().getTime(),
+                event: 'gtm.js'
+            });
+
+        })(window, 'dataLayer');
+    </script>
+    <script src="https://www.googletagmanager.com/gtm.js?id=GTM-TGFC6FV" id="_next-gtm" data-ntpc="GTM"
+        data-nscript="afterInteractive"></script>
+    <script src="https://www.googletagmanager.com/gtm.js?id=GTM-NGTLZ9CD" id="_next-gtm" data-ntpc="GTM"
+        data-nscript="afterInteractive"></script>
+    <script type="text/javascript" id="" charset="">
+        var gtm = window.google_tag_manager[google_tag_manager["rm"]["11065323"](31)];
+        if (google_tag_manager["rm"]["11065323"](32)) ! function (d, g, e) {
+            d.TiktokAnalyticsObject = e;
+            var a = d[e] = d[e] || [];
+            a.methods =
+                "page track identify instances debug on off once ready alias group enableCookie disableCookie"
+                .split(" ");
+            a.setAndDefer = function (b, c) {
+                b[c] = function () {
+                    b.push([c].concat(Array.prototype.slice.call(arguments, 0)))
+                }
+            };
+            for (d = 0; d < a.methods.length; d++) a.setAndDefer(a, a.methods[d]);
+            a.instance = function (b) {
+                b = a._i[b] || [];
+                for (var c = 0; c < a.methods.length; c++) a.setAndDefer(b, a.methods[c]);
+                return b
+            };
+            a.load = function (b,
+                c) {
+                var f = "https://analytics.tiktok.com/i18n/pixel/events.js";
+                a._i = a._i || {};
+                a._i[b] = [];
+                a._i[b]._u = f;
+                a._t = a._t || {};
+                a._t[b] = +new Date;
+                a._o = a._o || {};
+                a._o[b] = c || {};
+                a._partner = a._partner || "Salla";
+                c = document.createElement("script");
+                c.type = "text/javascript";
+                c.async = !0;
+                c.src = f + "?sdkid\x3d" + b + "\x26lib\x3d" + e;
+                b = document.getElementsByTagName("script")[0];
+                b.parentNode.insertBefore(c, b)
+            };
+            a.load("D2E7U23C77U67ECJ8P20");
+            google_tag_manager["rm"]["11065323"](33) && (d = {}, google_tag_manager["rm"]["11065323"](34) && (d
+                    .email = "undefined"), google_tag_manager["rm"]["11065323"](35) &&
+                (d.phone_number = "+undefined"), a.identify(d));
+            a.page({
+                event_id: "undefined"
+            })
+        }(window, document, "ttq"), gtm.onHtmlSuccess(37);
+        else gtm.onHtmlFailure(37);
+    </script>
+    <div style="display: none; visibility: hidden;">
+        <script>
+            (function () {
+                var a = window.google_tag_manager[google_tag_manager["rm"]["11065323"](39)],
+                    b = google_tag_manager["rm"]["11065323"](40);
+                if (b && b.startsWith("G")) a.onHtmlSuccess(41);
+                else a.onHtmlFailure(41)
+            })();
+        </script>
+    </div>
+    <script type="text/javascript" id="" charset="">
+        var gtm = window.google_tag_manager[google_tag_manager["rm"]["11065323"](44)];
+        if (google_tag_manager["rm"]["11065323"](45)) {
+            gtm.onHtmlSuccess(52);
+            (function (a, b, d) {
+                if (!a.snaptr) {
+                    var c = a.snaptr = function () {
+                        c.handleRequest ? c.handleRequest.apply(c, arguments) : c.queue.push(arguments)
+                    };
+                    c.queue = [];
+                    a = "script";
+                    r = b.createElement(a);
+                    r.async = !0;
+                    r.src = d;
+                    b = b.getElementsByTagName(a)[0];
+                    b.parentNode.insertBefore(r, b)
+                }
+            })(window, document, "https://sc-static.net/scevent.min.js");
+            var snapchat_customer = {};
+            google_tag_manager["rm"]["11065323"](46) && (snapchat_customer.email = "undefined");
+            google_tag_manager["rm"]["11065323"](47) &&
+                (snapchat_customer.phone_number = "undefined");
+            snaptr("init", "372becb5-4e1e-4730-86cc-7a100adf9e8d", {
+                user_hashed_email: snapchat_customer.email,
+                user_hashed_phone_number: snapchat_customer.phone_number,
+                click_id: google_tag_manager["rm"]["11065323"](49),
+                uuid_c1: google_tag_manager["rm"]["11065323"](50),
+                integration: google_tag_manager["rm"]["11065323"](51)
+            })
+        } else console.log("\x3e Salla: Snapchat pixel id is not available, we'll ignore the snapchat events"), gtm
+            .onHtmlFailure(52);
+    </script>
+    <div style="display: none; visibility: hidden;">
+        <script type="text/javascript">
+            var yandex_metrica = google_tag_manager["rm"]["11065323"](54).yandex_metrica.id;
+            (function (a, e, f, g, b, c, d) {
+                a[b] = a[b] || function () {
+                    (a[b].a = a[b].a || []).push(arguments)
+                };
+                a[b].l = 1 * new Date;
+                c = e.createElement(f);
+                d = e.getElementsByTagName(f)[0];
+                c.async = 1;
+                c.src = g;
+                d.parentNode.insertBefore(c, d)
+            })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+            ym(yandex_metrica, "init", {
+                clickmap: !0,
+                trackLinks: !0,
+                accurateTrackBounce: !0,
+                webvisor: !0,
+                ecommerce: "dataLayer"
+            });
+        </script>
+        try
+        {
+        document.write('<noscript></noscript>');
+        }catch (e) {
+        console.log('Yandex Metrika failed');
+        }
+
+    </div>
+    <script type="text/javascript" id="" charset="">
+        var gtm = window.google_tag_manager[google_tag_manager["rm"]["11065323"](56)];
+        if (google_tag_manager["rm"]["11065323"](57)) ! function (b, e, f, g, a, c, d) {
+            b.fbq || (a = b.fbq = function () {
+                    a.callMethod ? a.callMethod.apply(a, arguments) : a.queue.push(arguments)
+                }, b._fbq || (b._fbq = a), a.push = a, a.loaded = !0, a.version = "2.0", a.queue = [], c = e
+                .createElement(f), c.async = !0, c.src = g, d = e.getElementsByTagName(f)[0], d.parentNode
+                .insertBefore(c, d))
+        }(window, document, "script", "https://connect.facebook.net/en_US/fbevents.js"), fbq("init",
+            "705400978761338"), fbq("track", "PageView", {}, {
+            eventID: "undefined"
+        }), gtm.onHtmlSuccess(58);
+        else gtm.onHtmlFailure(58);
+    </script>
+    <script type="text/javascript" id="" charset="">
+        var gtm = window.google_tag_manager[google_tag_manager["rm"]["11065323"](60)];
+        if (google_tag_manager["rm"]["11065323"](61)) gtm.onHtmlSuccess(62);
+        else gtm.onHtmlFailure(62);
+    </script>
+    <iframe height="0" width="0" style="display: none; visibility: hidden;"></iframe>
+    <div style="display: none; visibility: hidden;">
+        <script>
+            var gtm = window.google_tag_manager[google_tag_manager["rm"]["11065323"](64)];
+            if (google_tag_manager["rm"]["11065323"](65)) gtm.onHtmlSuccess(66);
+            else gtm.onHtmlFailure(66);
+        </script>
+    </div>
+    <script type="text/javascript" id="" charset="">
+        "undefined" != typeof snaptr && snaptr("track", "PAGE_VIEW", {
+            client_dedup_id: "undefined"
+        });
+    </script>
+    <main class="flex flex-col min-h-screen animate-fadeIn">
+        <header class="bg-white py-5 sticky shadow-sm" style="background-color: rgb(255, 255, 255);">
+            <div class="container flex justify-center items-center"><a href="/"><img alt="Rhonda flowers" loading="lazy"
+                        width="76" height="0" decoding="async" data-nimg="1"
+                        src="https://cdn.salla.sa/cdn-cgi/image/fit=scale-down,width=400,height=400,onerror=redirect,format=auto/ZYngQn/2HGuJ3D7OY8nfoW6REOClWGG4WaZ8wTBdhNyHM32.png"
+                        style="color: transparent; width: 76px; height: auto; max-width: 76px;"></a></div>
+        </header>
+        <div class="s-block s-block--hero-area py-5 px-2.5 lg:p-8"
+            style="background-color: rgb(237, 226, 225); color: rgb(255, 255, 255);">
+            <div class="flex lg:flex-row flex-col container items-center justify-between gap-6 lg:gap-12">
+                <div class="content flex flex-col gap-8 items-center lg:items-start text-center lg:text-start max-w-xl">
+                    <div class="flex flex-col items-center lg:items-start gap-4">
+                        <h3 class="w-fit border-b-2 border-black text-sm font-medium">هدية تجملك</h3>
+                        <h2 class="text-3xl sm:text-4xl lg:text-6xl font-bold leading-[48px] lg:leading-[83px]">شوكلت
+                            هنوفيرين</h2>
+                        <p class="sm:text-2xl text-lg font-normal opacity-90">يقدم مع تنسيق من الورد الطبيعي حتي يكون
+                            هدية مثالية وتقدر تقسطها عى دفعات مع تابي او تمارا</p>
+                    </div>
+                    <div class="w-full">
+                        <div class="button-wrap mb-5 lg:mb-10 w-full flex justify-center lg:justify-start">
+                            <div class="max-w-md w-full">
+                                <salla-button classname="buy-button" width="wide" size="medium" disabled="false"
+                                    class="s-button-wrap hydrated" shape="btn" color="primary" fill="solid"
+                                    type="button">
+                                    <!----><button classname="buy-button" type="button"
+                                        class="undefined s-button-element s-button-btn s-button-solid s-button-wide s-button-primary s-button-loader-after"><span
+                                            class="s-button-text"><span class="flex gap-2.5"><span>اشتري الآن 289 <span
+                                                        class="sicon-sar"></span></span><span
+                                                    class="text-sm opacity-60 font-normal"><span
+                                                        class="line-through">320</span> <span
+                                                        class="sicon-sar"></span></span></span></span></button>
+                                </salla-button>
+                            </div>
+                        </div>
+                    </div>
+                </div><img alt="Next.js Logo" fetchpriority="high" loading="eager" width="800" height="700"
+                    decoding="async" data-nimg="1" class="relative lg:w-[60%]"
+                    src="https://cdn.files.salla.network/homepage/1845328656/4bbabfae-e22e-43bb-b0bd-7cad22624999.webp"
+                    style="color: transparent;">
+            </div>
+        </div>
+        <div class="s-block-statistics flex items-center py-8 lg:py-14" style="background-color: rgb(255, 255, 255);">
+            <div
+                class="wrapper grid md:grid-cols-3 grid-cols-1 gap-10 lg:gap-8 lg:gap-y-12 md:divide-x md:divide-x-reverse divide-[color-mix(in_srgb,var(--color-primary)_70%,white)] container">
+                <div
+                    class="feature-item flex flex-row items-center md:pr-6 md:px-0 px-4 md:justify-center [&amp;:nth-child(7n)]:!border-r-0 gap-8 group">
+                    <i
+                        class="sicon-add-to-cart text-5xl lg:text-6xl text-primary transition-all duration-500 group-hover:-scale-x-100"></i>
+                    <div>
+                        <h3 class="text-4xl lg:text-5xl font-bold text-primary">421</h3>
+                        <p class="text-xl font-normal text-dark opacity-60">الطلبات المكتملة</p>
+                    </div>
+                </div>
+                <div
+                    class="md:hidden h-[1px] w-1/3 bg-[color-mix(in_srgb,var(--color-primary)_70%,white)] last:hidden m-auto">
+                </div>
+                <div
+                    class="feature-item flex flex-row items-center md:pr-6 md:px-0 px-4 md:justify-center [&amp;:nth-child(7n)]:!border-r-0 gap-8 group">
+                    <i
+                        class="sicon-shipping-fast text-5xl lg:text-6xl text-primary transition-all duration-500 group-hover:-scale-x-100"></i>
+                    <div>
+                        <h3 class="text-4xl lg:text-5xl font-bold text-primary">407</h3>
+                        <p class="text-xl font-normal text-dark opacity-60">طلبات تم توصليها</p>
+                    </div>
+                </div>
+                <div
+                    class="md:hidden h-[1px] w-1/3 bg-[color-mix(in_srgb,var(--color-primary)_70%,white)] last:hidden m-auto">
+                </div>
+                <div
+                    class="feature-item flex flex-row items-center md:pr-6 md:px-0 px-4 md:justify-center [&amp;:nth-child(7n)]:!border-r-0 gap-8 group">
+                    <i
+                        class="sicon-cake text-5xl lg:text-6xl text-primary transition-all duration-500 group-hover:-scale-x-100"></i>
+                    <div>
+                        <h3 class="text-4xl lg:text-5xl font-bold text-primary">14</h3>
+                        <p class="text-xl font-normal text-dark opacity-60">طلب قيد التنفيذ</p>
+                    </div>
+                </div>
+                <div
+                    class="md:hidden h-[1px] w-1/3 bg-[color-mix(in_srgb,var(--color-primary)_70%,white)] last:hidden m-auto">
+                </div>
+            </div>
+        </div>
+        <section class="s-block s-block--fast-checkout relative py-8 md:py-16" data-title="اشتري الآن"
+            data-subtitle="ادفع ونت مطمن" data-login-title="يوصل اليوم"
+            data-login-subtitle="بعد اتمامك لطلب سيتم التواصل معك واكمال باقي التفاصيل">
+            <div class="absolute inset-0 bg-gradient-to-br from-gray-50 via-white to-gray-100"></div>
+            <div class="absolute top-0 left-0 w-32 h-32 bg-primary/5 rounded-full blur-3xl"></div>
+            <div class="absolute bottom-0 right-0 w-48 h-48 bg-primary/3 rounded-full blur-3xl"></div>
+            <div class="container relative z-10">
+                <div class="s-block--fast-checkout__header text-center mb-8 md:mb-12">
+                    <h2 class="main-title text-3xl md:text-4xl font-bold text-gray-900 mb-4 leading-tight">يوصل اليوم
+                    </h2>
+                    <p class="sub-title text-lg text-gray-600 max-w-2xl mx-auto leading-relaxed">بعد اتمامك لطلب سيتم
+                        التواصل معك واكمال باقي التفاصيل</p>
+                </div>
+                <div class="s-block--fast-checkout-main w-full mx-auto px-4 sm:px-0 space-y-8">
+                    <div class="overflow-hidden">
+                        <div class="flex flex-col lg:flex-row gap-2.5">
+                            <div class="lg:w-64 lg:flex-shrink-0 p-2 flex justify-center">
+                                <div class="product-image-container">
+                                    <div id="product-image-placeholder "
+                                        class="w-[150px] h-[150px] rounded-lg overflow-hidden flex flex-col">
+                                        <img src="https://cdn.salla.sa/ZYngQn/103c9555-8411-41e2-84a5-5a6ca91a6a0d-500x500-d07UTzvgsSiQ9gjSmyvKlhxKmgj3oZhQtcSRJlVY.jpg"
+                                            alt="هنوفيرين شوكلت" class="w-[150px] h-[150px] object-cover rounded-lg"
+                                            loading="lazy">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex-1">
+                                <div id="product-info" class="mb-6 pb-4">
+                                    <div id="product-info-placeholder" class="">
+                                        <h2 class="text-xl font-bold text-gray-900 mb-2">هنوفيرين شوكلت</h2>
+
+                                        <div class="flex items-center gap-2 mt-2">
+                                            <span class="text-md text-gray-500">احصل عليه بـ</span>
+                                            <span class="text-lg font-semibold text-primary">289 <span
+                                                    class="sicon-sar"></span></span>
+                                            <span class="text-sm text-gray-400 line-through">320 <span
+                                                    class="sicon-sar"></span></span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-4 sm:p-6 md:p-8 bg-gray-50 rounded-xl">
+                                    <div class="s-block--fast-checkout__product" data-product-id="1737694539">
+                                        <form enctype="multipart/form-data" method="post"
+                                            class="product-form flex flex-col gap-6">
+                                            <div>
+                                                <div
+                                                    class="flex items-center justify-between gap-4 transition-all duration-300">
+                                                    <label for="quantity"
+                                                        class="block text-sm font-bold text-gray-700 mb-2.5 md:mb-0 sm:mt-px">
+                                                        <b>الكمية</b>
+                                                    </label>
+                                                    <div class="mt-1 sm:mt-0 sm:col-span-1">
+                                                        <salla-quantity-input
+                                                            class="block w-fit s-quantity-input hydrated"
+                                                            cart-item-id="0" max="500" aria-label="Quantity" value="1"
+                                                            name="quantity">
+                                                            <!---->
+                                                            <div class="s-quantity-input-container"><button
+                                                                    class="s-quantity-input-increase-button s-quantity-input-button"
+                                                                    type="button"><span>
+                                                                        <!-- Generated by IcoMoon.io -->
+                                                                        <svg version="1.1"
+                                                                            xmlns="http://www.w3.org/2000/svg"
+                                                                            width="32" height="32" viewBox="0 0 32 32">
+                                                                            <title>add</title>
+                                                                            <path
+                                                                                d="M26.667 14.667h-9.333v-9.333c0-0.736-0.597-1.333-1.333-1.333s-1.333 0.597-1.333 1.333v9.333h-9.333c-0.736 0-1.333 0.597-1.333 1.333s0.597 1.333 1.333 1.333h9.333v9.333c0 0.736 0.597 1.333 1.333 1.333s1.333-0.597 1.333-1.333v-9.333h9.333c0.736 0 1.333-0.597 1.333-1.333s-0.597-1.333-1.333-1.333z">
+                                                                            </path>
+                                                                        </svg>
+                                                                    </span></button><input
+                                                                    class="s-quantity-input-input" cart-item-id="0"
+                                                                    max="500" aria-label="Quantity" name="quantity"
+                                                                    min="1"><button
+                                                                    class="s-quantity-input-decrease-button s-quantity-input-button"
+                                                                    type="button"><span>
+                                                                        <!-- Generated by IcoMoon.io -->
+                                                                        <svg version="1.1"
+                                                                            xmlns="http://www.w3.org/2000/svg"
+                                                                            width="32" height="32" viewBox="0 0 32 32">
+                                                                            <title>minus</title>
+                                                                            <path
+                                                                                d="M26.667 14.667h-21.333c-0.736 0-1.333 0.597-1.333 1.333s0.597 1.333 1.333 1.333h21.333c0.736 0 1.333-0.597 1.333-1.333s-0.597-1.333-1.333-1.333z">
+                                                                            </path>
+                                                                        </svg>
+                                                                    </span></button></div>
+                                                        </salla-quantity-input>
+                                                    </div>
+                                                </div>
+                                            </div><input type="hidden" name="id">
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="s-block--fast-checkout__widget">
+                        <salla-mini-checkout-widget inline="true" form-selector="form.product-form"
+                            config="{&quot;headers&quot;:{&quot;s-theme-id&quot;:&quot;landing-57070979&quot;},&quot;with_logout&quot;:true,&quot;colors&quot;:{&quot;primary&quot;:&quot;#ed1c24&quot;,&quot;reverse_primary&quot;:&quot;#ffe8f0&quot;}}"
+                            products="[1737694539]" store-id="1845328656" api="https://api.salla.dev/store/v1/"
+                            url="https://rhondaflowers.com/_app/fast-checkout" class="hydrated">
+                        </salla-mini-checkout-widget>
+                    </div>
+                    <div>
+                        <salla-payments class="flex justify-center items-center gap-2.5 s-payments-list-wrap hydrated">
+                            <ul class="s-payments-list">
+                                <li class="s-payments-list-item"><img class="lazy loaded" width="100%" height="100%"
+                                        src="https://cdn.salla.network/cdn-cgi/image/fit=scale-down,width=58,height=58,onerror=redirect,format=auto/images/payment/mada_mini.png"
+                                        data-src="https://cdn.salla.network/cdn-cgi/image/fit=scale-down,width=58,height=58,onerror=redirect,format=auto/images/payment/mada_mini.png"
+                                        alt="mada" loading="lazy" data-ll-status="loaded"></li>
+                                <li class="s-payments-list-item"><img class="lazy loaded" width="100%" height="100%"
+                                        src="https://cdn.salla.network/cdn-cgi/image/fit=scale-down,width=58,height=58,onerror=redirect,format=auto/images/payment/credit_card_mini.png"
+                                        data-src="https://cdn.salla.network/cdn-cgi/image/fit=scale-down,width=58,height=58,onerror=redirect,format=auto/images/payment/credit_card_mini.png"
+                                        alt="credit_card" loading="lazy" data-ll-status="loaded"></li>
+                                <li class="s-payments-list-item"><img class="lazy loaded" width="100%" height="100%"
+                                        src="https://cdn.salla.network/cdn-cgi/image/fit=scale-down,width=58,height=58,onerror=redirect,format=auto/images/payment/bank_mini.png"
+                                        data-src="https://cdn.salla.network/cdn-cgi/image/fit=scale-down,width=58,height=58,onerror=redirect,format=auto/images/payment/bank_mini.png"
+                                        alt="bank" loading="lazy" data-ll-status="loaded"></li>
+                                <li class="s-payments-list-item"><img class="lazy loaded" width="100%" height="100%"
+                                        src="https://cdn.salla.network/cdn-cgi/image/fit=scale-down,width=58,height=58,onerror=redirect,format=auto/images/payment/stc_pay_mini.png"
+                                        data-src="https://cdn.salla.network/cdn-cgi/image/fit=scale-down,width=58,height=58,onerror=redirect,format=auto/images/payment/stc_pay_mini.png"
+                                        alt="stc_pay" loading="lazy" data-ll-status="loaded"></li>
+                                <li class="s-payments-list-item"><img class="lazy loaded" width="100%" height="100%"
+                                        src="https://cdn.salla.network/cdn-cgi/image/fit=scale-down,width=58,height=58,onerror=redirect,format=auto/images/payment/apple_pay_mini.png"
+                                        data-src="https://cdn.salla.network/cdn-cgi/image/fit=scale-down,width=58,height=58,onerror=redirect,format=auto/images/payment/apple_pay_mini.png"
+                                        alt="apple_pay" loading="lazy" data-ll-status="loaded"></li>
+                                <li class="s-payments-list-item"><img class="lazy loaded" width="100%" height="100%"
+                                        src="https://cdn.salla.network/cdn-cgi/image/fit=scale-down,width=58,height=58,onerror=redirect,format=auto/images/payment/tabby_installment_mini.png"
+                                        data-src="https://cdn.salla.network/cdn-cgi/image/fit=scale-down,width=58,height=58,onerror=redirect,format=auto/images/payment/tabby_installment_mini.png"
+                                        alt="tabby_installment" loading="lazy" data-ll-status="loaded"></li>
+                                <li class="s-payments-list-item"><img class="lazy loaded" width="100%" height="100%"
+                                        src="https://cdn.salla.network/cdn-cgi/image/fit=scale-down,width=58,height=58,onerror=redirect,format=auto/images/payment/tamara_installment_mini.png"
+                                        data-src="https://cdn.salla.network/cdn-cgi/image/fit=scale-down,width=58,height=58,onerror=redirect,format=auto/images/payment/tamara_installment_mini.png"
+                                        alt="tamara_installment" loading="lazy" data-ll-status="loaded"></li>
+                                <li class="s-payments-list-item"><a target="_blank"
+                                        href="https://eauthenticate.saudibusiness.gov.sa/certificate-details/0000200132">
+                                        <img width="100%" height="100%"
+                                            src="https://cdn.salla.network/cdn-cgi/image/fit=scale-down,width=58,height=58,onerror=redirect,format=auto/images/sbc.png"
+                                            data-src="https://cdn.salla.network/cdn-cgi/image/fit=scale-down,width=58,height=58,onerror=redirect,format=auto/images/sbc.png"
+                                            class="lazy s-payments-sbc-image loaded" alt="SBC" loading="lazy"
+                                            data-ll-status="loaded"></a></li>
+                            </ul>
+                        </salla-payments>
+                    </div>
+                </div>
+            </div>
+            <div
+                class="overlay flex flex-col items-center justify-center bg-white/95 backdrop-blur-sm absolute inset-0 z-50 rounded-3xl hidden">
+                <div class="text-center">
+                    <salla-loading class="mb-4 s-loading-container hydrated"><svg aria-hidden="true" class="s-loading"
+                            viewBox="0 0 100 101" fill="none" xmlns="http://www.w3.org/2000/svg"
+                            style="width: 32px; height: 32px; color: rgb(229, 231, 235);">
+                            <path
+                                d="M100 50.5908C100 78.2051 77.6142 100.591 50 100.591C22.3858 100.591 0 78.2051 0 50.5908C0 22.9766 22.3858 0.59082 50 0.59082C77.6142 0.59082 100 22.9766 100 50.5908ZM9.08144 50.5908C9.08144 73.1895 27.4013 91.5094 50 91.5094C72.5987 91.5094 90.9186 73.1895 90.9186 50.5908C90.9186 27.9921 72.5987 9.67226 50 9.67226C27.4013 9.67226 9.08144 27.9921 9.08144 50.5908Z"
+                                fill="currentColor"></path>
+                            <path
+                                d="M93.9676 39.0409C96.393 38.4038 97.8624 35.9116 97.0079 33.5539C95.2932 28.8227 92.871 24.3692 89.8167 20.348C85.8452 15.1192 80.8826 10.7238 75.2124 7.41289C69.5422 4.10194 63.2754 1.94025 56.7698 1.05124C51.7666 0.367541 46.6976 0.446843 41.7345 1.27873C39.2613 1.69328 37.813 4.19778 38.4501 6.62326C39.0873 9.04874 41.5694 10.4717 44.0505 10.1071C47.8511 9.54855 51.7191 9.52689 55.5402 10.0491C60.8642 10.7766 65.9928 12.5457 70.6331 15.2552C75.2735 17.9648 79.3347 21.5619 82.5849 25.841C84.9175 28.9121 86.7997 32.2913 88.1811 35.8758C89.083 38.2158 91.5421 39.6781 93.9676 39.0409Z"
+                                fill="currentFill"></path>
+                        </svg></salla-loading>
+                    <p class="text-gray-600 text-sm font-medium">جاري تحميل خيارات المنتج...</p>
+                </div>
+            </div>
+        </section>
+        <div class="s-block s-block--faqs s-block--full-bg bg-gray-50 py-8 sm:py-16">
+            <div class="container">
+                <div class="title-wrapper w-full flex flex-col items-center justify-center text-center mb-8">
+                    <div class="w-[182px] h-0 border-t-2 border-[#333333] mb-2"></div>
+                    <h2 class="main-title sm:text-3xl text-2xl font-bold sm:leading-[60px] leading-[44px]">سؤال قد يأتي
+                        في ذهنك</h2>
+                    <p class="sub-title max-w-2xl text-base font-normal opacity-60">هذي الأسلة قد تسهل عليك طلبك</p>
+                </div>
+                <div class="button-wrap mb-5 lg:mb-10 w-full flex justify-center">
+                    <div class="max-w-md w-full">
+                        <salla-button classname="buy-button" width="wide" size="medium" disabled="false"
+                            class="s-button-wrap hydrated" shape="btn" color="primary" fill="solid" type="button">
+                            <!----><button classname="buy-button" type="button"
+                                class="undefined s-button-element s-button-btn s-button-solid s-button-wide s-button-primary s-button-loader-after"><span
+                                    class="s-button-text"><span class="flex gap-2.5"><span>اشتري الآن 289 <span
+                                                class="sicon-sar"></span></span><span
+                                            class="text-sm opacity-60 font-normal"><span class="line-through">320</span>
+                                            <span class="sicon-sar"></span></span></span></span></button></salla-button>
+                    </div>
+                </div>
+                <div class="faqs-list grid grid-cols-1 gap-5 md:gap-6 items-start xl:px-20">
+                    <div class="faq-item"><input class="hidden" id="faq-5-0" type="checkbox" value="0" name="faqs">
+                        <div
+                            class="faqs-list__item rounded shadow-md shadow-gray-100 relative overflow-hidden bg-white">
+                            <label for="faq-5-0"
+                                class="group leading-6 block text-sm z-1 p-6 font-bold cursor-pointer transition-colors rtl:pl-16 ltr:pr-16">متى
+                                يوصل طلبي ؟<span
+                                    class="open-badge content-[''] flex items-center justify-center w-8 h-8 bg-gray-50 rounded-full absolute top-[18px] rtl:left-4 ltr:right-4 transition duration-300 sicon-add group-hover:text-primary-reverse group-hover:bg-primary"></span></label>
+                            <div
+                                class="faq-answer-wrap relative after:hidden after:content-[''] after:bg-gradient-to-t after:from-white after:h-5 after:w-full after:absolute after:bottom-0 after:left-0 after:pointer-events-none after:z-1">
+                                <div
+                                    class="faq-answer px-6 rtl:pl-10 ltr:pr-10 text-gray-600 text-sm transition-all duration-300 max-h-0 opacity-0 -translate-y-2 leading-6 overflow-y-auto">
+                                    <p class="leading-7">يوصلك طلبك في نفس اليوم وتقدر تحدد يوم آخر </p>
+                                    <div class="h-8"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="faq-item"><input class="hidden" id="faq-5-1" type="checkbox" value="1" name="faqs">
+                        <div
+                            class="faqs-list__item rounded shadow-md shadow-gray-100 relative overflow-hidden bg-white">
+                            <label for="faq-5-1"
+                                class="group leading-6 block text-sm z-1 p-6 font-bold cursor-pointer transition-colors rtl:pl-16 ltr:pr-16">هل
+                                اقدر اغير لون الورد ؟<span
+                                    class="open-badge content-[''] flex items-center justify-center w-8 h-8 bg-gray-50 rounded-full absolute top-[18px] rtl:left-4 ltr:right-4 transition duration-300 sicon-add group-hover:text-primary-reverse group-hover:bg-primary"></span></label>
+                            <div
+                                class="faq-answer-wrap relative after:hidden after:content-[''] after:bg-gradient-to-t after:from-white after:h-5 after:w-full after:absolute after:bottom-0 after:left-0 after:pointer-events-none after:z-1">
+                                <div
+                                    class="faq-answer px-6 rtl:pl-10 ltr:pr-10 text-gray-600 text-sm transition-all duration-300 max-h-0 opacity-0 -translate-y-2 leading-6 overflow-y-auto">
+                                    <p class="leading-7">تقدر تغير لون الورد حسب المتوفر بالعادة تتوفر جميع الالوان </p>
+                                    <div class="h-8"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="faq-item"><input class="hidden" id="faq-5-2" type="checkbox" value="2" name="faqs">
+                        <div
+                            class="faqs-list__item rounded shadow-md shadow-gray-100 relative overflow-hidden bg-white">
+                            <label for="faq-5-2"
+                                class="group leading-6 block text-sm z-1 p-6 font-bold cursor-pointer transition-colors rtl:pl-16 ltr:pr-16">كيف
+                                ارسلها هديه لشخص ؟<span
+                                    class="open-badge content-[''] flex items-center justify-center w-8 h-8 bg-gray-50 rounded-full absolute top-[18px] rtl:left-4 ltr:right-4 transition duration-300 sicon-add group-hover:text-primary-reverse group-hover:bg-primary"></span></label>
+                            <div
+                                class="faq-answer-wrap relative after:hidden after:content-[''] after:bg-gradient-to-t after:from-white after:h-5 after:w-full after:absolute after:bottom-0 after:left-0 after:pointer-events-none after:z-1">
+                                <div
+                                    class="faq-answer px-6 rtl:pl-10 ltr:pr-10 text-gray-600 text-sm transition-all duration-300 max-h-0 opacity-0 -translate-y-2 leading-6 overflow-y-auto">
+                                    <p class="leading-7">تقدر تطلب احنا نتواصل معك ونطلب منك رقم المستلم واحنا نتكفل
+                                        بالباقي </p>
+                                    <div class="h-8"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="faq-item"><input class="hidden" id="faq-5-3" type="checkbox" value="3" name="faqs">
+                        <div
+                            class="faqs-list__item rounded shadow-md shadow-gray-100 relative overflow-hidden bg-white">
+                            <label for="faq-5-3"
+                                class="group leading-6 block text-sm z-1 p-6 font-bold cursor-pointer transition-colors rtl:pl-16 ltr:pr-16">هل
+                                اقدر اغير العبارات وكيف ؟<span
+                                    class="open-badge content-[''] flex items-center justify-center w-8 h-8 bg-gray-50 rounded-full absolute top-[18px] rtl:left-4 ltr:right-4 transition duration-300 sicon-add group-hover:text-primary-reverse group-hover:bg-primary"></span></label>
+                            <div
+                                class="faq-answer-wrap relative after:hidden after:content-[''] after:bg-gradient-to-t after:from-white after:h-5 after:w-full after:absolute after:bottom-0 after:left-0 after:pointer-events-none after:z-1">
+                                <div
+                                    class="faq-answer px-6 rtl:pl-10 ltr:pr-10 text-gray-600 text-sm transition-all duration-300 max-h-0 opacity-0 -translate-y-2 leading-6 overflow-y-auto">
+                                    <p class="leading-7">بعد ما تمم طلبك بنتواصل معك على الواتس اب وناخذ منك التعديل
+                                        واضافة العباره على الكرت </p>
+                                    <div class="h-8"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="faq-item"><input class="hidden" id="faq-5-4" type="checkbox" value="4" name="faqs">
+                        <div
+                            class="faqs-list__item rounded shadow-md shadow-gray-100 relative overflow-hidden bg-white">
+                            <label for="faq-5-4"
+                                class="group leading-6 block text-sm z-1 p-6 font-bold cursor-pointer transition-colors rtl:pl-16 ltr:pr-16">أيش
+                                نوع الشوكلت ؟<span
+                                    class="open-badge content-[''] flex items-center justify-center w-8 h-8 bg-gray-50 rounded-full absolute top-[18px] rtl:left-4 ltr:right-4 transition duration-300 sicon-add group-hover:text-primary-reverse group-hover:bg-primary"></span></label>
+                            <div
+                                class="faq-answer-wrap relative after:hidden after:content-[''] after:bg-gradient-to-t after:from-white after:h-5 after:w-full after:absolute after:bottom-0 after:left-0 after:pointer-events-none after:z-1">
+                                <div
+                                    class="faq-answer px-6 rtl:pl-10 ltr:pr-10 text-gray-600 text-sm transition-all duration-300 max-h-0 opacity-0 -translate-y-2 leading-6 overflow-y-auto">
+                                    <p class="leading-7">مكس براند هي تشكيلة فاخرة ومتنوعة من الشوكولاتة الفاخرة تحتوي
+                                        على 42 قطعه وهي مزيج غني من النكهات والقوامات المختلفة مثل الشوكولاتة الداكنة
+                                        والبيضاء، مع إضافات مثل المكسرات بأنواعها، قطع الكراميل الناعمة، والبسكويت
+                                        المقرمش، وبعضها يحتوي التوت </p>
+                                    <div class="h-8"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="s-block s-block--images-gallery py-12 sm:px-8 px-2">
+            <div
+                class="wrapper container flex flex-row gap-2.5 md:gap-5 lg:gap-8 items-center justify-center flex-wrap">
+                <div class="image-item w-[279px] h-[600px] overflow-hidden group"><img alt="" loading="lazy" width="278"
+                        height="600" decoding="async" data-nimg="1"
+                        class="w-full h-full object-cover transition-all duration-500 group-hover:scale-110"
+                        src="https://cdn.files.salla.network/homepage/1845328656/ef2a8adc-8e49-4329-982d-ec4534f33082.webp"
+                        style="color: transparent; width: 278px; height: 600px;"></div>
+                <div class="image-item w-[279px] h-[600px] overflow-hidden group"><img alt="" loading="lazy" width="278"
+                        height="600" decoding="async" data-nimg="1"
+                        class="w-full h-full object-cover transition-all duration-500 group-hover:scale-110"
+                        src="https://cdn.files.salla.network/homepage/1845328656/42e14bad-5426-4bfc-8b05-8ca92d718062.webp"
+                        style="color: transparent; width: 278px; height: 600px;"></div>
+                <div class="image-item w-[279px] h-[600px] overflow-hidden group"><img alt="" loading="lazy" width="278"
+                        height="600" decoding="async" data-nimg="1"
+                        class="w-full h-full object-cover transition-all duration-500 group-hover:scale-110"
+                        src="https://cdn.files.salla.network/homepage/1845328656/de0e8ea1-6292-4e60-92cc-6dc469791d7f.webp"
+                        style="color: transparent; width: 278px; height: 600px;"></div>
+                <div class="image-item w-[279px] h-[600px] overflow-hidden group"><img alt="" loading="lazy" width="278"
+                        height="600" decoding="async" data-nimg="1"
+                        class="w-full h-full object-cover transition-all duration-500 group-hover:scale-110"
+                        src="https://cdn.files.salla.network/homepage/1845328656/37c59e2d-6beb-4f9d-95c9-81068799c647.webp"
+                        style="color: transparent; width: 278px; height: 600px;"></div>
+            </div>
+        </div>
+        <div class="s-block s-block--certificates py-8 lg:py-16">
+            <div class="container">
+                <div class="title-wrapper w-full flex flex-col items-center justify-center text-center mb-8">
+                    <div class="w-[182px] h-0 border-t-2 border-[#333333] mb-2"></div>
+                    <h2 class="main-title sm:text-3xl text-2xl font-bold sm:leading-[60px] leading-[44px]">نفخر ونعتز
+                        بشهادات الجهات المعتمدة</h2>
+                    <p class="sub-title max-w-2xl text-base font-normal opacity-60">بشهادات تثبت الثقة لعملائنا و اننا
+                        نضمن لهم افضل الجودة و الخدمة</p>
+                </div>
+                <div class="shadow-lg shadow-black/[0.03] bg-white grid grid-cols-3 p-5 lg:p-10 gap-5 lg:gap-10"><a
+                        href="https://zatca.gov.sa/ar/Pages/default.aspx" target="_blank"
+                        class="flex-center hover:opacity-80 transition-all duration-300 hover:scale-105"><img
+                            alt="هيئة الزكاة و الضريبة" fetchpriority="high" width="300" height="100" decoding="async"
+                            data-nimg="1" class="relative object-contain h-auto max-h-[80px] max-w-full mx-auto"
+                            src="https://cdn.salla.network/images/themes/landing-page/default-certi-logo-1.png"
+                            style="color: transparent;"></a><a href="https://maroof.sa/" target="_blank"
+                        class="flex-center hover:opacity-80 transition-all duration-300 hover:scale-105"><img
+                            alt="معروف" fetchpriority="high" width="300" height="100" decoding="async" data-nimg="1"
+                            class="relative object-contain h-auto max-h-[80px] max-w-full mx-auto"
+                            src="https://cdn.salla.network/images/themes/landing-page/default-certi-logo-2.png"
+                            style="color: transparent;"></a><a
+                        href="https://eauthenticate.saudibusiness.gov.sa/certificate-details" target="_blank"
+                        class="flex-center hover:opacity-80 transition-all duration-300 hover:scale-105"><img
+                            alt="المركز السعودي للاعمال" fetchpriority="high" width="300" height="100" decoding="async"
+                            data-nimg="1" class="relative object-contain h-auto max-h-[80px] max-w-full mx-auto"
+                            src="https://cdn.salla.network/images/themes/landing-page/default-certi-logo-3.png"
+                            style="color: transparent;"></a></div>
+            </div>
+        </div>
+        <div class="s-block s-block--store-rating py-12 container">
+            <div class="flex flex-col gap-3 bg-[#FFF6EB] py-10 px-12 rounded-3xl border border=[#F8F8F8]"
+                style="background-color: rgb(242, 245, 247);">
+                <div class="flex flex-row items-center gap-4">
+                    <div class="store-logo flex items-center w-[71px] h-[71px] rounded-full border border-[#333333]"><a
+                            href="/"><img alt="Rhonda flowers" loading="lazy" width="71" height="71" decoding="async"
+                                data-nimg="1" class=""
+                                src="https://cdn.salla.sa/cdn-cgi/image/fit=scale-down,width=400,height=400,onerror=redirect,format=auto/ZYngQn/2HGuJ3D7OY8nfoW6REOClWGG4WaZ8wTBdhNyHM32.png"
+                                style="color: transparent;"></a></div>
+                    <div class="flex flex-col sm:flex-row sm:items-center items-start">
+                        <h1 class="sm:text-4xl text-2xl font-bold break-words mb-1">Rhonda flowers</h1>
+                        <div class="flex flex-row items-center gap-1 text-[#FFAD21] sm:mr-2 mr-0.5 mt-auto"><i
+                                class="sicon-star2 sm:text-2xl text-base"></i><span
+                                class="sm:text-[30px] text-base font-bold">5</span><span
+                                class="text-black sm:text-xl text-[10px] font-medium sm:px-2 px-1">( 61 تقييم)</span>
+                        </div>
+                    </div>
+                </div>
+                <p class="sm:max-w-[55%] text-sm font-medium leading-6 opacity-50">متجر ورد وهدايا</p>
+                <div class="flex flex-row items-center gap-2"><a href="https://wa.me/966555827261" target="_blank"
+                        rel="noopener noreferrer" aria-label="WhatsApp"
+                        class="w-8 h-8 flex items-center justify-center rounded-full bg-[#393B41] border border-[#44464D]"><i
+                            class="sicon-whatsapp text-white"></i></a><a href="tel:+966555827261"
+                        class="text-sm font-normal" aria-label="Call +966555827261">+966555827261</a></div>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>
